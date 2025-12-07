@@ -1,0 +1,1115 @@
+{
+  "7th_science": {
+    "1.A": {
+      "code": "7_sci_1.1.1",
+      "title": "",
+      "objectives": [
+        "Define a scientific problem using appropriate terminology",
+        "Identify and use appropriate reference materials for scientific investigation",
+        "Plan the steps of a scientific investigation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.1"
+    },
+    "2.A": {
+      "code": "7_sci_1.1.2",
+      "title": "",
+      "objectives": [
+        "Identify independent and dependent variables in investigations",
+        "Collect and organize data systematically",
+        "Interpret data and analyze information to draw conclusions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.1"
+    },
+    "3.A": {
+      "code": "7_sci_1.2.1",
+      "title": "",
+      "objectives": [
+        "Differentiate between replication and repetition in scientific investigations",
+        "Explain why replication by others is important in science",
+        "Understand the role of multiple trials in scientific experiments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.2"
+    },
+    "4.A": {
+      "code": "7_sci_1.2.2",
+      "title": "",
+      "objectives": [
+        "Apply understanding of replication and repetition to design experiments",
+        "Practice identifying replication and repetition in sample investigations",
+        "Explain how replication strengthens scientific conclusions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.2"
+    },
+    "5.A": {
+      "code": "7_sci_1.3.1",
+      "title": "",
+      "objectives": [
+        "Identify test variables (independent variables) in experiments",
+        "Identify outcome variables (dependent variables) in experiments",
+        "Explain the relationship between independent and dependent variables"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.4"
+    },
+    "6.A": {
+      "code": "7_sci_1.3.2",
+      "title": "",
+      "objectives": [
+        "Practice identifying variables in various experimental scenarios",
+        "Design simple experiments with clear independent and dependent variables",
+        "Explain how controlling variables improves experimental validity"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.4"
+    },
+    "7.A": {
+      "code": "7_sci_1.4.1",
+      "title": "",
+      "objectives": [
+        "Define empirical evidence and its role in science",
+        "Explain that empirical evidence is based on observations",
+        "Understand how scientific explanations are built on cumulative observations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.6"
+    },
+    "8.A": {
+      "code": "7_sci_1.5.1",
+      "title": "",
+      "objectives": [
+        "Recognize the differences between scientific theories and laws",
+        "Provide examples of scientific theories",
+        "Provide examples of scientific laws",
+        "Explain why both theories and laws are important in science"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.3.1"
+    },
+    "9.A": {
+      "code": "7_sci_1.6.1",
+      "title": "",
+      "objectives": [
+        "Distinguish between experiments and other forms of scientific investigation",
+        "Identify characteristics that define an experiment",
+        "Recognize that not all scientific investigations are experiments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.3"
+    },
+    "10.A": {
+      "code": "7_sci_1.6.2",
+      "title": "",
+      "objectives": [
+        "Explain that not all scientific knowledge is derived from experimentation",
+        "Identify alternative methods of scientific investigation",
+        "Understand when experiments are appropriate versus other methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.3"
+    },
+    "11.A": {
+      "code": "7_sci_1.6.3",
+      "title": "",
+      "objectives": [
+        "Explore observational studies as a form of scientific investigation",
+        "Understand how surveys contribute to scientific knowledge",
+        "Examine the role of modeling in science"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.3"
+    },
+    "12.A": {
+      "code": "7_sci_1.6.4",
+      "title": "",
+      "objectives": [
+        "Apply understanding to categorize different types of scientific investigations",
+        "Compare and contrast experiments with observational studies",
+        "Evaluate which type of investigation is most appropriate for different scenarios"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.3"
+    },
+    "13.A": {
+      "code": "7_sci_1.7.1",
+      "title": "",
+      "objectives": [
+        "Describe methods commonly used in biology",
+        "Identify tools and techniques used by biologists",
+        "Explain how biological methods help answer questions about living organisms"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.5"
+    },
+    "14.A": {
+      "code": "7_sci_1.7.2",
+      "title": "",
+      "objectives": [
+        "Describe methods commonly used in geology",
+        "Identify tools and techniques used by geologists",
+        "Explain how geological methods help answer questions about Earth"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.5"
+    },
+    "15.A": {
+      "code": "7_sci_1.7.3",
+      "title": "",
+      "objectives": [
+        "Describe methods commonly used in physics",
+        "Identify tools and techniques used by physicists",
+        "Explain how physics methods help answer questions about matter and energy"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.5"
+    },
+    "16.A": {
+      "code": "7_sci_1.7.4",
+      "title": "",
+      "objectives": [
+        "Compare and contrast methods used across biology, geology, and physics",
+        "Identify similarities in scientific methods across disciplines",
+        "Explain why different fields use different specialized methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.5"
+    },
+    "17.A": {
+      "code": "7_sci_1.8.1",
+      "title": "",
+      "objectives": [
+        "Explain that scientific knowledge results from debate within the science community",
+        "Understand the role of peer review in science",
+        "Recognize how scientists challenge and confirm each other\"s work"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.7"
+    },
+    "18.A": {
+      "code": "7_sci_1.8.2",
+      "title": "",
+      "objectives": [
+        "Describe the process of scientific confirmation",
+        "Explain how the scientific community validates new findings",
+        "Understand why scientific consensus is important"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.1.7"
+    },
+    "19.A": {
+      "code": "7_sci_1.9.1",
+      "title": "",
+      "objectives": [
+        "Identify instances where scientific knowledge has changed over time",
+        "Explain reasons why scientific knowledge changes",
+        "Understand that new evidence can lead to revised explanations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.2.1"
+    },
+    "20.A": {
+      "code": "7_sci_1.9.2",
+      "title": "",
+      "objectives": [
+        "Examine historical examples of changing scientific ideas",
+        "Explain how new interpretations can change scientific understanding",
+        "Recognize that science is dynamic and self-correcting"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.2.1"
+    },
+    "21.A": {
+      "code": "7_sci_1.10.1",
+      "title": "",
+      "objectives": [
+        "Identify benefits of using scientific models",
+        "Identify limitations of scientific models",
+        "Explain why models are useful despite their limitations",
+        "Evaluate the appropriateness of different models for different purposes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.N.3.2"
+    },
+    "22.A": {
+      "code": "7_sci_2.1.1",
+      "title": "",
+      "objectives": [
+        "Describe the structure of DNA",
+        "Explain the function of DNA in cells",
+        "Understand that DNA is the molecule of heredity"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.1"
+    },
+    "23.A": {
+      "code": "7_sci_2.1.2",
+      "title": "",
+      "objectives": [
+        "Define genes and their location on chromosomes",
+        "Explain how genes code for traits",
+        "Understand the relationship between DNA, genes, and chromosomes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.1"
+    },
+    "24.A": {
+      "code": "7_sci_2.1.3",
+      "title": "",
+      "objectives": [
+        "Explain how traits are specified by genes",
+        "Describe how genetic information determines characteristics",
+        "Understand the connection between genotype and phenotype"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.1"
+    },
+    "25.A": {
+      "code": "7_sci_2.1.4",
+      "title": "",
+      "objectives": [
+        "Explain how heredity passes genetic instructions between generations",
+        "Describe the inheritance of traits from parents to offspring",
+        "Understand why offspring resemble their parents"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.1"
+    },
+    "26.A": {
+      "code": "7_sci_2.1.5",
+      "title": "",
+      "objectives": [
+        "Apply understanding of DNA and heredity to real-world examples",
+        "Explain genetic inheritance patterns",
+        "Review and assess understanding of DNA, genes, chromosomes, and heredity"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.1"
+    },
+    "27.A": {
+      "code": "7_sci_2.2.1",
+      "title": "",
+      "objectives": [
+        "Define genotype and phenotype",
+        "Differentiate between genotype and phenotype",
+        "Understand how genotype determines phenotype"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.2"
+    },
+    "28.A": {
+      "code": "7_sci_2.2.2",
+      "title": "",
+      "objectives": [
+        "Construct Punnett Squares to predict offspring genotypes",
+        "Determine probability of genotype combinations",
+        "Calculate phenotype ratios from Punnett Squares"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.2"
+    },
+    "29.A": {
+      "code": "7_sci_2.2.3",
+      "title": "",
+      "objectives": [
+        "Interpret pedigrees to trace inheritance patterns",
+        "Identify carriers and affected individuals in pedigrees",
+        "Determine modes of inheritance from pedigree analysis"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.2"
+    },
+    "30.A": {
+      "code": "7_sci_2.2.4",
+      "title": "",
+      "objectives": [
+        "Apply Punnett Squares to complex inheritance problems",
+        "Analyze multi-generational pedigrees",
+        "Determine probabilities for various genetic scenarios"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.2"
+    },
+    "31.A": {
+      "code": "7_sci_2.3.1",
+      "title": "",
+      "objectives": [
+        "Define mitosis and meiosis",
+        "Identify the basic steps of cell division",
+        "Understand the purpose of each type of cell division"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.3"
+    },
+    "32.A": {
+      "code": "7_sci_2.3.2",
+      "title": "",
+      "objectives": [
+        "Describe asexual reproduction",
+        "Explain the process of mitosis in detail",
+        "Understand how mitosis produces identical daughter cells"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.3"
+    },
+    "33.A": {
+      "code": "7_sci_2.3.3",
+      "title": "",
+      "objectives": [
+        "Describe sexual reproduction",
+        "Explain the process of meiosis in detail",
+        "Understand how meiosis produces genetically diverse gametes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.3"
+    },
+    "34.A": {
+      "code": "7_sci_2.3.4",
+      "title": "",
+      "objectives": [
+        "Compare mitosis and meiosis",
+        "Contrast sexual and asexual reproduction",
+        "Identify advantages and disadvantages of each type of reproduction"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.3"
+    },
+    "35.A": {
+      "code": "7_sci_2.3.5",
+      "title": "",
+      "objectives": [
+        "Apply understanding of reproduction types to organisms",
+        "Explain why organisms use different reproductive strategies",
+        "Assess understanding of mitosis, meiosis, and reproduction"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.3"
+    },
+    "36.A": {
+      "code": "7_sci_2.4.1",
+      "title": "",
+      "objectives": [
+        "Define biotechnology and its applications",
+        "Identify different types of biotechnology",
+        "Understand the basic principles behind biotechnology"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.4"
+    },
+    "37.A": {
+      "code": "7_sci_2.4.2",
+      "title": "",
+      "objectives": [
+        "Explain the process of cloning",
+        "Describe different types of cloning",
+        "Understand applications of cloning technology"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.4"
+    },
+    "38.A": {
+      "code": "7_sci_2.4.3",
+      "title": "",
+      "objectives": [
+        "Define genetic engineering",
+        "Explain how genetic engineering modifies organisms",
+        "Identify examples of genetically engineered organisms"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.4"
+    },
+    "39.A": {
+      "code": "7_sci_2.4.4",
+      "title": "",
+      "objectives": [
+        "Explain artificial selection and selective breeding",
+        "Describe how humans have used artificial selection",
+        "Compare artificial selection to natural selection"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.4"
+    },
+    "40.A": {
+      "code": "7_sci_2.4.5",
+      "title": "",
+      "objectives": [
+        "Analyze the impact of biotechnology on individuals",
+        "Recognize medical applications of biotechnology",
+        "Understand how biotechnology affects personal health"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.4"
+    },
+    "41.A": {
+      "code": "7_sci_2.4.6",
+      "title": "",
+      "objectives": [
+        "Analyze the impact of biotechnology on society",
+        "Examine agricultural applications of biotechnology",
+        "Recognize the impact of biotechnology on the environment"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.4"
+    },
+    "42.A": {
+      "code": "7_sci_2.4.7",
+      "title": "",
+      "objectives": [
+        "Evaluate ethical considerations in biotechnology",
+        "Discuss benefits and concerns of biotechnology applications",
+        "Synthesize understanding of biotechnology\"s impact on individuals, society, and environment"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.16.4"
+    },
+    "43.A": {
+      "code": "7_sci_3.1.1",
+      "title": "",
+      "objectives": [
+        "Define fossils and explain how they form",
+        "Identify different types of fossil evidence",
+        "Understand the conditions necessary for fossil formation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.1"
+    },
+    "44.A": {
+      "code": "7_sci_3.1.2",
+      "title": "",
+      "objectives": [
+        "Describe various types of fossils",
+        "Explain different processes of fossilization",
+        "Compare and contrast fossil types"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.1"
+    },
+    "45.A": {
+      "code": "7_sci_3.1.3",
+      "title": "",
+      "objectives": [
+        "Explain how fossils provide evidence for evolution",
+        "Recognize patterns in the fossil record",
+        "Understand how fossils support the theory of evolution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.1"
+    },
+    "46.A": {
+      "code": "7_sci_3.1.4",
+      "title": "",
+      "objectives": [
+        "Analyze fossil records to identify evolutionary changes",
+        "Interpret transitional fossils",
+        "Use fossil evidence to draw conclusions about past life"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.1"
+    },
+    "47.A": {
+      "code": "7_sci_3.1.5",
+      "title": "",
+      "objectives": [
+        "Apply understanding of fossil evidence to real-world examples",
+        "Evaluate the completeness of fossil records",
+        "Assess understanding of fossils and evolution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.1"
+    },
+    "48.A": {
+      "code": "7_sci_3.2.1",
+      "title": "",
+      "objectives": [
+        "Define evolution and natural selection",
+        "Explain the basic mechanism of natural selection",
+        "Understand how natural selection leads to evolution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.2"
+    },
+    "49.A": {
+      "code": "7_sci_3.2.2",
+      "title": "",
+      "objectives": [
+        "Explain genetic variation within populations",
+        "Identify sources of genetic variation",
+        "Understand why genetic variation is necessary for evolution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.2"
+    },
+    "50.A": {
+      "code": "7_sci_3.2.3",
+      "title": "",
+      "objectives": [
+        "Describe environmental factors that influence natural selection",
+        "Explain how environmental pressures affect survival",
+        "Identify examples of environmental selection pressures"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.2"
+    },
+    "51.A": {
+      "code": "7_sci_3.2.4",
+      "title": "",
+      "objectives": [
+        "Explain how natural selection leads to diversity",
+        "Describe adaptive radiation and speciation",
+        "Understand the relationship between natural selection and biodiversity"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.2"
+    },
+    "52.A": {
+      "code": "7_sci_3.2.5",
+      "title": "",
+      "objectives": [
+        "Analyze case studies of natural selection in action",
+        "Apply understanding of natural selection to real organisms",
+        "Explain specific examples of evolutionary adaptations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.2"
+    },
+    "53.A": {
+      "code": "7_sci_3.2.6",
+      "title": "",
+      "objectives": [
+        "Examine Darwin\"s theory of evolution by natural selection",
+        "Understand the modern synthesis of evolutionary theory",
+        "Connect genetic variation and environmental factors to evolutionary outcomes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.2"
+    },
+    "54.A": {
+      "code": "7_sci_3.2.7",
+      "title": "",
+      "objectives": [
+        "Synthesize understanding of genetic variation, environmental factors, and natural selection",
+        "Apply evolutionary principles to predict outcomes",
+        "Assess understanding of evolution and natural selection"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.2"
+    },
+    "55.A": {
+      "code": "7_sci_3.3.1",
+      "title": "",
+      "objectives": [
+        "Define adaptation and its role in survival",
+        "Explain what it means for organisms to be adapted to their environment",
+        "Understand the relationship between adaptation and natural selection"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "56.A": {
+      "code": "7_sci_3.3.2",
+      "title": "",
+      "objectives": [
+        "Identify reasons why some organisms cannot adapt",
+        "Explain factors that limit adaptability",
+        "Understand the speed of environmental change versus adaptation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "57.A": {
+      "code": "7_sci_3.3.3",
+      "title": "",
+      "objectives": [
+        "Explain how inability to adapt contributes to extinction",
+        "Describe the process leading from maladaptation to extinction",
+        "Understand the role of environmental change in extinction"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "58.A": {
+      "code": "7_sci_3.3.4",
+      "title": "",
+      "objectives": [
+        "Examine current extinction events",
+        "Analyze historical mass extinction events",
+        "Compare causes of different extinction events"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "59.A": {
+      "code": "7_sci_3.3.5",
+      "title": "",
+      "objectives": [
+        "Investigate case studies of extinct species",
+        "Identify factors that led to specific extinctions",
+        "Analyze what prevented these species from adapting"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "60.A": {
+      "code": "7_sci_3.3.6",
+      "title": "",
+      "objectives": [
+        "Examine endangered species and threats to their survival",
+        "Identify factors preventing adaptation in endangered species",
+        "Understand the difference between extinct and endangered status"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "61.A": {
+      "code": "7_sci_3.3.7",
+      "title": "",
+      "objectives": [
+        "Analyze human impact on species extinction",
+        "Identify anthropogenic factors contributing to extinction",
+        "Understand habitat loss, pollution, and climate change as extinction factors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "62.A": {
+      "code": "7_sci_3.3.8",
+      "title": "",
+      "objectives": [
+        "Explore conservation efforts to prevent extinction",
+        "Understand the importance of biodiversity",
+        "Examine strategies to help species adapt to changing environments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "63.A": {
+      "code": "7_sci_3.3.9",
+      "title": "",
+      "objectives": [
+        "Apply understanding of adaptation and extinction to current issues",
+        "Evaluate the effectiveness of conservation measures",
+        "Synthesize knowledge of adaptation failure and species survival"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "64.A": {
+      "code": "7_sci_3.3.10",
+      "title": "",
+      "objectives": [
+        "Review key concepts of adaptation, inability to adapt, and extinction",
+        "Connect evolution, natural selection, and extinction",
+        "Assess comprehensive understanding of evolution unit"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.15.3"
+    },
+    "65.A": {
+      "code": "7_sci_4.1.1",
+      "title": "",
+      "objectives": [
+        "Define ecosystems and their components",
+        "Explain the concept of energy flow through ecosystems",
+        "Understand how energy enters and moves through living systems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "66.A": {
+      "code": "7_sci_4.1.2",
+      "title": "",
+      "objectives": [
+        "Define producers and their role in ecosystems",
+        "Explain photosynthesis and autotrophs",
+        "Understand how producers capture energy from the sun"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "67.A": {
+      "code": "7_sci_4.1.3",
+      "title": "",
+      "objectives": [
+        "Define consumers and their role in ecosystems",
+        "Differentiate between herbivores, carnivores, and omnivores",
+        "Explain how consumers obtain energy"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "68.A": {
+      "code": "7_sci_4.1.4",
+      "title": "",
+      "objectives": [
+        "Define decomposers and their role in ecosystems",
+        "Explain how decomposers recycle nutrients",
+        "Understand the importance of decomposers in nutrient cycling"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "69.A": {
+      "code": "7_sci_4.1.5",
+      "title": "",
+      "objectives": [
+        "Construct and interpret food chains",
+        "Understand the flow of energy through food chains",
+        "Identify producers, consumers, and decomposers in food chains"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "70.A": {
+      "code": "7_sci_4.1.6",
+      "title": "",
+      "objectives": [
+        "Construct and interpret food webs",
+        "Understand the complexity of feeding relationships",
+        "Explain how food webs differ from food chains"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "71.A": {
+      "code": "7_sci_4.1.7",
+      "title": "",
+      "objectives": [
+        "Explain energy transfer through trophic levels",
+        "Understand energy pyramids and the 10% rule",
+        "Calculate energy available at different trophic levels"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "72.A": {
+      "code": "7_sci_4.1.8",
+      "title": "",
+      "objectives": [
+        "Apply understanding to construct and analyze complex food webs",
+        "Predict impacts of removing organisms from food webs",
+        "Assess understanding of energy flow and feeding relationships"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.1"
+    },
+    "73.A": {
+      "code": "7_sci_4.2.1",
+      "title": "",
+      "objectives": [
+        "Define symbiotic and non-symbiotic organism relationships",
+        "Identify different types of organism interactions",
+        "Understand how organisms affect each other in ecosystems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.2"
+    },
+    "74.A": {
+      "code": "7_sci_4.2.2",
+      "title": "",
+      "objectives": [
+        "Define mutualism and provide examples",
+        "Define commensalism and provide examples",
+        "Compare mutualism and commensalism",
+        "Explain benefits to organisms in these relationships"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.2"
+    },
+    "75.A": {
+      "code": "7_sci_4.2.3",
+      "title": "",
+      "objectives": [
+        "Define predation and provide examples",
+        "Explain predator-prey relationships",
+        "Understand population dynamics between predators and prey"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.2"
+    },
+    "76.A": {
+      "code": "7_sci_4.2.4",
+      "title": "",
+      "objectives": [
+        "Define parasitism and provide examples",
+        "Explain parasite-host relationships",
+        "Compare parasitism to predation",
+        "Understand the impact of parasites on host organisms"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.2"
+    },
+    "77.A": {
+      "code": "7_sci_4.2.5",
+      "title": "",
+      "objectives": [
+        "Define competition and provide examples",
+        "Differentiate between intraspecific and interspecific competition",
+        "Explain how competition affects populations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.2"
+    },
+    "78.A": {
+      "code": "7_sci_4.2.6",
+      "title": "",
+      "objectives": [
+        "Compare and contrast all five organism relationships",
+        "Identify relationships in real ecosystem examples",
+        "Analyze how relationships affect ecosystem stability"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.2"
+    },
+    "79.A": {
+      "code": "7_sci_4.2.7",
+      "title": "",
+      "objectives": [
+        "Apply understanding to classify organism interactions",
+        "Evaluate the importance of various relationships in ecosystems",
+        "Assess comprehensive understanding of organism relationships"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.2"
+    },
+    "80.A": {
+      "code": "7_sci_4.3.1",
+      "title": "",
+      "objectives": [
+        "Define limiting factors in ecosystems",
+        "Identify biotic and abiotic limiting factors",
+        "Understand how limiting factors affect population size"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.3"
+    },
+    "81.A": {
+      "code": "7_sci_4.3.2",
+      "title": "",
+      "objectives": [
+        "Describe disease as a limiting factor",
+        "Explain how parasitism limits populations",
+        "Analyze predation as a population control mechanism",
+        "Understand biotic limiting factors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.3"
+    },
+    "82.A": {
+      "code": "7_sci_4.3.3",
+      "title": "",
+      "objectives": [
+        "Explain how food availability limits populations",
+        "Describe water as a limiting factor",
+        "Analyze space and territory as limiting factors",
+        "Explain the importance of shelter and nesting sites"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.3"
+    },
+    "83.A": {
+      "code": "7_sci_4.3.4",
+      "title": "",
+      "objectives": [
+        "Analyze the impact of limiting factors on native populations",
+        "Understand carrying capacity",
+        "Explain population growth patterns related to limiting factors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.3"
+    },
+    "84.A": {
+      "code": "7_sci_4.3.5",
+      "title": "",
+      "objectives": [
+        "Investigate case studies of limiting factors affecting populations",
+        "Analyze real-world examples of population limitation",
+        "Evaluate human impact on limiting factors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.3"
+    },
+    "85.A": {
+      "code": "7_sci_4.3.6",
+      "title": "",
+      "objectives": [
+        "Synthesize understanding of limiting factors and their impacts",
+        "Apply knowledge to predict population changes",
+        "Assess comprehensive understanding of ecology and interdependence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SC.7.L.17.3"
+    }
+  }
+}

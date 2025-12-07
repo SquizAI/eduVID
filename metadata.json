@@ -1,0 +1,5 @@
+{
+  "name": "EduVid Creator: 7th Grade Science",
+  "description": "An educational tool to generate short science videos for 7th graders. Users can select a topic, generate a script, create a reference image with Nano Banana, and then bring it to life with Veo.",
+  "requestFramePermissions": []
+}

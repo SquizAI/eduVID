@@ -1,0 +1,1208 @@
+{
+  "9th_math": {
+    "1.B": {
+      "code": "9_math_1.1.1",
+      "title": "",
+      "objectives": [
+        "Prove that vertical angles are congruent",
+        "Identify and apply relationships between parallel lines and transversals",
+        "Apply perpendicular bisector properties in proofs",
+        "Write geometric proofs using two-column format"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.1"
+    },
+    "2.B": {
+      "code": "9_math_1.1.2",
+      "title": "",
+      "objectives": [
+        "Prove that vertical angles are congruent",
+        "Identify and apply relationships between parallel lines and transversals",
+        "Apply perpendicular bisector properties in proofs",
+        "Write geometric proofs using paragraph format"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.1"
+    },
+    "3.B": {
+      "code": "9_math_1.1.3",
+      "title": "",
+      "objectives": [
+        "Prove that vertical angles are congruent",
+        "Identify and apply relationships between parallel lines and transversals",
+        "Apply perpendicular bisector properties in proofs",
+        "Write geometric proofs using flow chart format"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.1"
+    },
+    "4.B": {
+      "code": "9_math_1.1.4",
+      "title": "",
+      "objectives": [
+        "Prove relationships and theorems about lines and angles",
+        "Solve problems involving postulates and theorems",
+        "Apply all proof formats appropriately",
+        "Analyze relationships between parallel and perpendicular lines"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.1"
+    },
+    "5.B": {
+      "code": "9_math_1.2.1",
+      "title": "",
+      "objectives": [
+        "Construct copies of line segments using compass and straightedge",
+        "Construct copies of angles using compass and straightedge",
+        "Apply construction techniques with precision",
+        "Use dynamic geometry software for constructions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.1"
+    },
+    "6.B": {
+      "code": "9_math_1.2.2",
+      "title": "",
+      "objectives": [
+        "Construct copies of segments and angles using paper folding",
+        "Construct copies of segments and angles using string",
+        "Apply reflective devices for geometric constructions",
+        "Compare different construction methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.1"
+    },
+    "7.B": {
+      "code": "9_math_1.2.3",
+      "title": "",
+      "objectives": [
+        "Construct copies of segments and angles accurately",
+        "Verify constructions using measurement",
+        "Apply appropriate tools for different construction tasks",
+        "Create complex figures using segment and angle constructions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.1"
+    },
+    "8.B": {
+      "code": "9_math_1.3.1",
+      "title": "",
+      "objectives": [
+        "Construct angle bisectors using compass and straightedge",
+        "Construct perpendicular bisectors using compass and straightedge",
+        "Identify properties of angle bisectors",
+        "Identify properties of perpendicular bisectors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.2"
+    },
+    "9.B": {
+      "code": "9_math_1.3.2",
+      "title": "",
+      "objectives": [
+        "Construct angle bisectors using paper folding",
+        "Construct perpendicular bisectors using dynamic geometry software",
+        "Apply bisector constructions to solve geometric problems",
+        "Verify bisector properties through construction"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.2"
+    },
+    "10.B": {
+      "code": "9_math_1.3.3",
+      "title": "",
+      "objectives": [
+        "Construct both angle and perpendicular bisectors accurately",
+        "Apply bisector constructions in complex figures",
+        "Solve problems using bisector properties",
+        "Create geometric designs using bisector constructions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.2"
+    },
+    "11.B": {
+      "code": "9_math_1.4.1",
+      "title": "",
+      "objectives": [
+        "Calculate weighted averages of two points on a line",
+        "Determine points that divide segments in given ratios",
+        "Apply the section formula on a coordinate plane",
+        "Solve problems involving partitioned line segments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.1"
+    },
+    "12.B": {
+      "code": "9_math_1.4.2",
+      "title": "",
+      "objectives": [
+        "Determine weighted averages of multiple points on a line",
+        "Apply weighted average to find centroids",
+        "Solve real-world problems using weighted averages",
+        "Verify solutions using alternative methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.1"
+    },
+    "13.B": {
+      "code": "9_math_1.4.3",
+      "title": "",
+      "objectives": [
+        "Calculate weighted averages in complex scenarios",
+        "Apply weighted average concepts to geometric figures",
+        "Solve optimization problems using weighted averages",
+        "Connect weighted averages to center of mass"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.1"
+    },
+    "14.B": {
+      "code": "9_math_1.5.1",
+      "title": "",
+      "objectives": [
+        "Apply the distance formula to find lengths of line segments",
+        "Apply the midpoint formula to find midpoints of segments",
+        "Solve problems involving distance and midpoint on coordinate plane",
+        "Verify collinearity using distance formula"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.3"
+    },
+    "15.B": {
+      "code": "9_math_1.5.2",
+      "title": "",
+      "objectives": [
+        "Determine if points lie on a circle using distance formula",
+        "Find equations of circles using distance from center",
+        "Identify tangent lines to circles using coordinate geometry",
+        "Solve problems involving circles on the coordinate plane"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.3"
+    },
+    "16.B": {
+      "code": "9_math_1.5.3",
+      "title": "",
+      "objectives": [
+        "Solve problems involving lines, circles, and triangles on coordinate plane",
+        "Apply distance and midpoint formulas in multi-step problems",
+        "Use coordinate geometry to analyze geometric relationships",
+        "Verify geometric properties algebraically"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.3"
+    },
+    "17.B": {
+      "code": "9_math_1.6.1",
+      "title": "",
+      "objectives": [
+        "Describe translations algebraically using coordinate notation",
+        "Describe rotations of 90°, 180°, and 270° algebraically",
+        "Describe reflections algebraically across various lines",
+        "Describe dilations algebraically with various scale factors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.1"
+    },
+    "18.B": {
+      "code": "9_math_1.6.2",
+      "title": "",
+      "objectives": [
+        "Represent transformations using coordinate rules",
+        "Apply transformation rules to multiple points",
+        "Predict the result of transformations algebraically",
+        "Verify transformations by graphing"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.1"
+    },
+    "19.B": {
+      "code": "9_math_1.6.3",
+      "title": "",
+      "objectives": [
+        "Apply multiple transformations using algebraic notation",
+        "Determine algebraic rules for composite transformations",
+        "Solve problems involving transformations on coordinate plane",
+        "Analyze the effects of transformations on coordinates"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.1"
+    },
+    "20.B": {
+      "code": "9_math_1.7.1",
+      "title": "",
+      "objectives": [
+        "Identify transformations that preserve distance (rigid transformations)",
+        "Identify transformations that do not preserve distance",
+        "Distinguish between translations, rotations, reflections, and dilations",
+        "Analyze the effect of each transformation on distance"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.2"
+    },
+    "21.B": {
+      "code": "9_math_1.7.2",
+      "title": "",
+      "objectives": [
+        "Classify transformations as rigid or non-rigid",
+        "Determine properties preserved by different transformations",
+        "Apply understanding of rigid transformations to solve problems",
+        "Explain why dilations are not rigid transformations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.2"
+    },
+    "22.B": {
+      "code": "9_math_1.7.3",
+      "title": "",
+      "objectives": [
+        "Identify rigid transformations in real-world contexts",
+        "Apply knowledge of distance preservation in problem-solving",
+        "Compare and contrast rigid and non-rigid transformations",
+        "Verify transformation properties through measurement"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.2"
+    },
+    "23.B": {
+      "code": "9_math_2.8.1",
+      "title": "",
+      "objectives": [
+        "Prove triangle congruence using Side-Side-Side (SSS)",
+        "Prove triangle congruence using Side-Angle-Side (SAS)",
+        "Identify corresponding parts of congruent triangles",
+        "Apply SSS and SAS to solve geometric problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.2"
+    },
+    "24.B": {
+      "code": "9_math_2.8.2",
+      "title": "",
+      "objectives": [
+        "Prove triangle congruence using Angle-Side-Angle (ASA)",
+        "Prove triangle congruence using Angle-Angle-Side (AAS)",
+        "Distinguish between ASA and AAS congruence",
+        "Apply ASA and AAS to solve geometric problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.2"
+    },
+    "25.B": {
+      "code": "9_math_2.8.3",
+      "title": "",
+      "objectives": [
+        "Prove triangle congruence using Hypotenuse-Leg (HL) for right triangles",
+        "Select appropriate congruence postulate for given triangles",
+        "Write complete congruence proofs using all methods",
+        "Apply CPCTC (Corresponding Parts of Congruent Triangles are Congruent)"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.2"
+    },
+    "26.B": {
+      "code": "9_math_2.9.1",
+      "title": "",
+      "objectives": [
+        "Prove that interior angles of a triangle sum to 180°",
+        "Prove that exterior angles of a triangle sum to 360°",
+        "Apply angle sum theorems to find missing angles",
+        "Solve multi-step problems using triangle angle relationships"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.3"
+    },
+    "27.B": {
+      "code": "9_math_2.9.2",
+      "title": "",
+      "objectives": [
+        "Prove and apply the triangle inequality theorem",
+        "Determine if three side lengths can form a triangle",
+        "Prove that base angles of isosceles triangles are congruent",
+        "Apply isosceles triangle properties to solve problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.3"
+    },
+    "28.B": {
+      "code": "9_math_2.9.3",
+      "title": "",
+      "objectives": [
+        "Prove the triangle midsegment theorem",
+        "Apply midsegment theorem (parallel to third side, half the length)",
+        "Prove that medians of a triangle meet at the centroid",
+        "Apply centroid properties to divide medians"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.3"
+    },
+    "29.B": {
+      "code": "9_math_2.9.4",
+      "title": "",
+      "objectives": [
+        "Prove and apply all triangle theorems in complex problems",
+        "Combine multiple triangle properties in proofs",
+        "Solve real-world problems using triangle theorems",
+        "Justify triangle relationships using appropriate theorems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.3"
+    },
+    "30.B": {
+      "code": "9_math_2.10.1",
+      "title": "",
+      "objectives": [
+        "Identify transformation sequences that map figures onto themselves",
+        "Identify transformation sequences that map figures onto other figures",
+        "Determine lines of symmetry using reflections",
+        "Determine rotational symmetry using rotations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.3"
+    },
+    "31.B": {
+      "code": "9_math_2.10.2",
+      "title": "",
+      "objectives": [
+        "Describe sequences of transformations algebraically",
+        "Apply composite transformations to geometric figures",
+        "Determine the single transformation equivalent to a sequence",
+        "Analyze symmetry using transformation sequences"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.3"
+    },
+    "32.B": {
+      "code": "9_math_2.10.3",
+      "title": "",
+      "objectives": [
+        "Identify complex transformation sequences",
+        "Apply transformation sequences to solve mapping problems",
+        "Create transformation sequences to achieve specific results",
+        "Verify transformation sequences through coordinate analysis"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.3"
+    },
+    "33.B": {
+      "code": "9_math_2.11.1",
+      "title": "",
+      "objectives": [
+        "Draw translated figures on coordinate plane",
+        "Draw rotated figures on coordinate plane",
+        "Draw reflected figures on coordinate plane",
+        "Draw dilated figures on coordinate plane"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.5"
+    },
+    "34.B": {
+      "code": "9_math_2.11.2",
+      "title": "",
+      "objectives": [
+        "Draw figures after sequences of transformations",
+        "Verify transformations by measuring transformed figures",
+        "Apply transformations to complex geometric shapes",
+        "Use technology to visualize transformation sequences"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.5"
+    },
+    "35.B": {
+      "code": "9_math_2.12.1",
+      "title": "",
+      "objectives": [
+        "Apply translations to justify congruence of figures",
+        "Apply rotations to justify congruence of figures",
+        "Apply reflections to justify congruence of figures",
+        "Use rigid transformations to prove triangle congruence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.6"
+    },
+    "36.B": {
+      "code": "9_math_2.12.2",
+      "title": "",
+      "objectives": [
+        "Apply sequences of rigid transformations to justify congruence",
+        "Prove congruence using transformation-based arguments",
+        "Compare transformation proofs with traditional congruence proofs",
+        "Justify congruence of polygons using rigid transformations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.6"
+    },
+    "37.B": {
+      "code": "9_math_2.13.1",
+      "title": "",
+      "objectives": [
+        "Apply dilations to justify similarity of figures",
+        "Prove triangle similarity using Angle-Angle (AA)",
+        "Apply transformations to show similarity relationships",
+        "Combine rigid transformations and dilations for similarity"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.8"
+    },
+    "38.B": {
+      "code": "9_math_2.13.2",
+      "title": "",
+      "objectives": [
+        "Justify similarity using sequences of transformations",
+        "Prove similarity of polygons using transformations",
+        "Apply similarity transformations to solve real-world problems",
+        "Compare transformation-based and ratio-based similarity proofs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.2.8"
+    },
+    "39.B": {
+      "code": "9_math_2.14.1",
+      "title": "",
+      "objectives": [
+        "Solve problems involving congruent triangles",
+        "Solve problems involving similar triangles",
+        "Apply scale factors to find missing measures in similar figures",
+        "Use congruence and similarity to solve real-world problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.6"
+    },
+    "40.B": {
+      "code": "9_math_2.14.2",
+      "title": "",
+      "objectives": [
+        "Solve problems involving congruent and similar quadrilaterals",
+        "Apply congruence and similarity to other polygons",
+        "Use indirect measurement with similar figures",
+        "Solve complex multi-step congruence and similarity problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.6"
+    },
+    "41.B": {
+      "code": "9_math_2.14.3",
+      "title": "",
+      "objectives": [
+        "Apply congruence and similarity in real-world contexts",
+        "Solve optimization problems using congruence and similarity",
+        "Combine congruence and similarity with other geometric concepts",
+        "Justify solutions using congruence and similarity properties"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.6"
+    },
+    "42.B": {
+      "code": "9_math_2.15.1",
+      "title": "",
+      "objectives": [
+        "Construct inscribed circles of triangles using compass and straightedge",
+        "Construct circumscribed circles of triangles using compass and straightedge",
+        "Identify properties of inscribed and circumscribed circles",
+        "Locate the incenter and circumcenter of a triangle"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.3"
+    },
+    "43.B": {
+      "code": "9_math_2.15.2",
+      "title": "",
+      "objectives": [
+        "Construct inscribed and circumscribed circles using dynamic geometry software",
+        "Apply properties of inscribed and circumscribed circles",
+        "Solve problems involving inscribed and circumscribed circles",
+        "Verify construction accuracy using measurement"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.5.3"
+    },
+    "44.B": {
+      "code": "9_math_3.16.1",
+      "title": "",
+      "objectives": [
+        "Prove that opposite sides of parallelograms are congruent",
+        "Prove that opposite angles of parallelograms are congruent",
+        "Apply parallelogram properties to find missing measures",
+        "Identify parallelograms using sufficient conditions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.4"
+    },
+    "45.B": {
+      "code": "9_math_3.16.2",
+      "title": "",
+      "objectives": [
+        "Prove that consecutive angles of parallelograms are supplementary",
+        "Prove that diagonals of parallelograms bisect each other",
+        "Apply diagonal properties to solve problems",
+        "Use parallelogram properties in coordinate proofs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.4"
+    },
+    "46.B": {
+      "code": "9_math_3.16.3",
+      "title": "",
+      "objectives": [
+        "Prove that diagonals of rectangles are congruent",
+        "Apply rectangle properties to solve problems",
+        "Prove properties of special parallelograms (rhombus, square)",
+        "Classify quadrilaterals based on properties"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.4"
+    },
+    "47.B": {
+      "code": "9_math_3.16.4",
+      "title": "",
+      "objectives": [
+        "Prove and apply all parallelogram theorems",
+        "Solve complex problems involving parallelograms",
+        "Write comprehensive proofs about parallelogram properties",
+        "Apply parallelogram properties in real-world contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.4"
+    },
+    "48.B": {
+      "code": "9_math_3.17.1",
+      "title": "",
+      "objectives": [
+        "Prove the trapezoid midsegment theorem",
+        "Apply midsegment theorem to find missing measures",
+        "Calculate lengths using trapezoid midsegment properties",
+        "Identify trapezoids and their components"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.5"
+    },
+    "49.B": {
+      "code": "9_math_3.17.2",
+      "title": "",
+      "objectives": [
+        "Prove that base angles of isosceles trapezoids are congruent",
+        "Prove that diagonals of isosceles trapezoids are congruent",
+        "Apply isosceles trapezoid properties to solve problems",
+        "Distinguish between trapezoids and isosceles trapezoids"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.5"
+    },
+    "50.B": {
+      "code": "9_math_3.17.3",
+      "title": "",
+      "objectives": [
+        "Prove and apply all trapezoid theorems",
+        "Solve complex problems involving trapezoids",
+        "Compare properties of trapezoids and parallelograms",
+        "Apply trapezoid properties in real-world applications"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.1.5"
+    },
+    "51.B": {
+      "code": "9_math_3.18.1",
+      "title": "",
+      "objectives": [
+        "Use distance formula to classify triangles by side lengths",
+        "Use slope to classify triangles by angle measures",
+        "Classify triangles as scalene, isosceles, or equilateral",
+        "Classify triangles as acute, right, or obtuse"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.2"
+    },
+    "52.B": {
+      "code": "9_math_3.18.2",
+      "title": "",
+      "objectives": [
+        "Use coordinate geometry to classify quadrilaterals",
+        "Prove quadrilateral properties using slopes and distances",
+        "Identify parallelograms, rectangles, rhombi, and squares on coordinate plane",
+        "Justify quadrilateral classifications algebraically"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.2"
+    },
+    "53.B": {
+      "code": "9_math_3.18.3",
+      "title": "",
+      "objectives": [
+        "Use coordinate geometry to classify and justify properties of circles",
+        "Determine if points lie on a circle using distance formula",
+        "Find center and radius of circles from equations",
+        "Classify geometric figures on coordinate plane"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.2"
+    },
+    "54.B": {
+      "code": "9_math_3.18.4",
+      "title": "",
+      "objectives": [
+        "Apply coordinate geometry to classify complex figures",
+        "Justify properties of multiple geometric figures",
+        "Solve classification problems using multiple coordinate geometry tools",
+        "Write coordinate proofs for figure properties"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.2"
+    },
+    "55.B": {
+      "code": "9_math_3.19.1",
+      "title": "",
+      "objectives": [
+        "Find medians of triangles on coordinate plane",
+        "Locate centroids of triangles using coordinate geometry",
+        "Apply the centroid formula to divide medians in 2:1 ratio",
+        "Verify centroid location using multiple medians"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.3"
+    },
+    "56.B": {
+      "code": "9_math_3.19.2",
+      "title": "",
+      "objectives": [
+        "Determine if lines are parallel using slope",
+        "Determine if lines are perpendicular using slope",
+        "Apply parallel and perpendicular slope relationships to quadrilaterals",
+        "Solve problems involving slopes of sides and diagonals"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.3"
+    },
+    "57.B": {
+      "code": "9_math_3.19.3",
+      "title": "",
+      "objectives": [
+        "Solve complex problems involving triangles on coordinate plane",
+        "Solve complex problems involving quadrilaterals on coordinate plane",
+        "Apply multiple coordinate geometry concepts in single problems",
+        "Verify geometric properties using coordinate methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.3"
+    },
+    "58.B": {
+      "code": "9_math_3.20.1",
+      "title": "",
+      "objectives": [
+        "Calculate perimeter of polygons on coordinate plane",
+        "Calculate area of triangles on coordinate plane",
+        "Apply distance formula to find perimeters",
+        "Apply coordinate formulas to find areas"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.4"
+    },
+    "59.B": {
+      "code": "9_math_3.20.2",
+      "title": "",
+      "objectives": [
+        "Calculate area of quadrilaterals on coordinate plane",
+        "Calculate perimeter and area of composite figures",
+        "Apply shoelace formula for polygon areas",
+        "Solve optimization problems involving perimeter and area"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.4"
+    },
+    "60.B": {
+      "code": "9_math_3.20.3",
+      "title": "",
+      "objectives": [
+        "Solve complex perimeter and area problems on coordinate plane",
+        "Apply perimeter and area to real-world coordinate geometry problems",
+        "Combine multiple coordinate geometry concepts",
+        "Verify solutions using alternative methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.3.4"
+    },
+    "61.B": {
+      "code": "9_math_3.21.1",
+      "title": "",
+      "objectives": [
+        "Calculate area of triangles using base and height",
+        "Calculate area of parallelograms and trapezoids",
+        "Apply area formulas to regular polygons",
+        "Solve problems involving composite 2D figures"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.4"
+    },
+    "62.B": {
+      "code": "9_math_3.21.2",
+      "title": "",
+      "objectives": [
+        "Calculate area of circles and sectors",
+        "Apply area formulas to irregular polygons",
+        "Find areas using decomposition strategies",
+        "Solve real-world area problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.4"
+    },
+    "63.B": {
+      "code": "9_math_3.21.3",
+      "title": "",
+      "objectives": [
+        "Calculate areas of complex composite figures",
+        "Apply area concepts to optimization problems",
+        "Solve multi-step area problems",
+        "Verify area calculations using multiple methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.4"
+    },
+    "64.B": {
+      "code": "9_math_3.21.4",
+      "title": "",
+      "objectives": [
+        "Solve advanced 2D area problems",
+        "Apply area formulas in real-world contexts",
+        "Calculate areas involving multiple geometric shapes",
+        "Justify area solutions with complete explanations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.4"
+    },
+    "65.B": {
+      "code": "9_math_4.22.1",
+      "title": "",
+      "objectives": [
+        "Calculate secant segment lengths using power of a point theorem",
+        "Calculate tangent segment lengths using tangent properties",
+        "Calculate chord lengths using chord properties",
+        "Apply segment relationships in circles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.1"
+    },
+    "66.B": {
+      "code": "9_math_4.22.2",
+      "title": "",
+      "objectives": [
+        "Solve problems involving external secant segments",
+        "Solve problems involving tangent-secant relationships",
+        "Apply chord, secant, and tangent theorems to complex problems",
+        "Verify segment relationships using multiple methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.1"
+    },
+    "67.B": {
+      "code": "9_math_4.23.1",
+      "title": "",
+      "objectives": [
+        "Calculate inscribed angle measures",
+        "Calculate central angle measures",
+        "Apply inscribed angle theorem (inscribed angle = ½ central angle)",
+        "Solve problems involving angles and intercepted arcs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.2"
+    },
+    "68.B": {
+      "code": "9_math_4.23.2",
+      "title": "",
+      "objectives": [
+        "Calculate angles formed by tangent-secant intersections",
+        "Calculate angles formed by chord intersections",
+        "Calculate angles formed by secant-secant intersections",
+        "Apply all angle relationship theorems in circles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.2"
+    },
+    "69.B": {
+      "code": "9_math_4.24.1",
+      "title": "",
+      "objectives": [
+        "Solve problems with triangles inscribed in circles",
+        "Apply properties of inscribed right triangles",
+        "Use angle relationships in inscribed triangles",
+        "Calculate measures in inscribed triangles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.3"
+    },
+    "70.B": {
+      "code": "9_math_4.24.2",
+      "title": "",
+      "objectives": [
+        "Solve problems with quadrilaterals inscribed in circles",
+        "Apply properties of cyclic quadrilaterals (opposite angles supplementary)",
+        "Determine if quadrilaterals can be inscribed in circles",
+        "Apply inscribed polygon properties to solve complex problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.3"
+    },
+    "71.B": {
+      "code": "9_math_4.25.1",
+      "title": "",
+      "objectives": [
+        "Calculate arc length using the arc length formula",
+        "Relate arc length to radius and central angle",
+        "Convert between degrees and radians for arc length",
+        "Apply arc length to real-world problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.4"
+    },
+    "72.B": {
+      "code": "9_math_4.25.2",
+      "title": "",
+      "objectives": [
+        "Calculate sector area using the sector area formula",
+        "Relate sector area to radius and central angle",
+        "Solve problems combining arc length and sector area",
+        "Apply arc length and sector area to real-world contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.6.4"
+    },
+    "73.B": {
+      "code": "9_math_4.26.1",
+      "title": "",
+      "objectives": [
+        "Derive the equation of a circle using the Pythagorean Theorem",
+        "Derive the equation of a circle using distance formula",
+        "Write equations of circles given center and radius",
+        "Identify center and radius from standard form equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.2"
+    },
+    "74.B": {
+      "code": "9_math_4.26.2",
+      "title": "",
+      "objectives": [
+        "Complete the square to convert circle equations to standard form",
+        "Derive circle equations from given information",
+        "Create circle equations using key features",
+        "Apply circle equations to solve geometric problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.2"
+    },
+    "75.B": {
+      "code": "9_math_4.27.1",
+      "title": "",
+      "objectives": [
+        "Graph circles from equations in standard form",
+        "Identify domain and range of circles",
+        "Identify center and radius from graphs",
+        "Determine if points lie on circles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.3"
+    },
+    "76.B": {
+      "code": "9_math_4.27.2",
+      "title": "",
+      "objectives": [
+        "Graph circles from equations in general form",
+        "Solve problems modeled with circle equations",
+        "Apply circle equations to real-world scenarios",
+        "Analyze key features of circles from equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.3"
+    },
+    "77.B": {
+      "code": "9_math_4.28.1",
+      "title": "",
+      "objectives": [
+        "Define sine as opposite/hypotenuse for acute angles",
+        "Define cosine as adjacent/hypotenuse for acute angles",
+        "Define tangent as opposite/adjacent for acute angles",
+        "Identify opposite, adjacent, and hypotenuse in right triangles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.1"
+    },
+    "78.B": {
+      "code": "9_math_4.28.2",
+      "title": "",
+      "objectives": [
+        "Calculate sine, cosine, and tangent ratios for acute angles",
+        "Apply trigonometric ratios to find side lengths",
+        "Apply trigonometric ratios to find angle measures",
+        "Use reciprocal trigonometric functions (cosecant, secant, cotangent)"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.1"
+    },
+    "79.B": {
+      "code": "9_math_4.29.1",
+      "title": "",
+      "objectives": [
+        "Solve right triangles using sine, cosine, and tangent",
+        "Apply Pythagorean Theorem to solve right triangles",
+        "Use special right triangles (30-60-90) to find measures",
+        "Use special right triangles (45-45-90) to find measures"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.2"
+    },
+    "80.B": {
+      "code": "9_math_4.29.2",
+      "title": "",
+      "objectives": [
+        "Solve real-world problems using right triangle trigonometry",
+        "Apply angle of elevation and depression concepts",
+        "Combine trigonometric ratios with Pythagorean Theorem",
+        "Solve multi-step right triangle problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.2"
+    },
+    "81.B": {
+      "code": "9_math_4.30.1",
+      "title": "",
+      "objectives": [
+        "Identify cross-sections of right cylinders parallel to base",
+        "Identify cross-sections of right cylinders perpendicular to base",
+        "Identify cross-sections of prisms and pyramids",
+        "Identify cross-sections of cones parallel and perpendicular to base"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.1"
+    },
+    "82.B": {
+      "code": "9_math_4.31.1",
+      "title": "",
+      "objectives": [
+        "Identify 3D objects generated by rotating rectangles",
+        "Identify 3D objects generated by rotating triangles",
+        "Identify 3D objects generated by rotating circles and semicircles",
+        "Describe rotations that create specific 3D solids"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.2"
+    },
+    "83.B": {
+      "code": "9_math_4.32.1",
+      "title": "",
+      "objectives": [
+        "Determine how dilations affect area of 2D figures",
+        "Determine how dilations affect surface area of 3D figures",
+        "Determine how dilations affect volume of 3D figures",
+        "Apply scale factor relationships (area: k², volume: k³)"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.3"
+    },
+    "84.B": {
+      "code": "9_math_4.33.1",
+      "title": "",
+      "objectives": [
+        "Calculate volume of cylinders",
+        "Calculate volume of prisms (rectangular, triangular, other)",
+        "Calculate volume of pyramids",
+        "Calculate volume of cones"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.5"
+    },
+    "85.B": {
+      "code": "9_math_4.33.2",
+      "title": "",
+      "objectives": [
+        "Calculate volume of spheres",
+        "Apply volume formulas to density problems",
+        "Apply volume formulas to container capacity problems",
+        "Apply Cavalieri\"s Principle to justify volume formulas"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.5"
+    },
+    "86.B": {
+      "code": "9_math_4.34.1",
+      "title": "",
+      "objectives": [
+        "Calculate surface area of cylinders",
+        "Calculate surface area of prisms",
+        "Calculate surface area of pyramids and cones",
+        "Calculate surface area of spheres and composite 3D figures"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.4.6"
+    }
+  }
+}

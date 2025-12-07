@@ -1,0 +1,1109 @@
+{
+  "7th_ela": {
+    "1.A": {
+      "code": "7_ela_1.1.1",
+      "title": "",
+      "objectives": [
+        "Use academic vocabulary appropriately in written responses",
+        "Integrate Tier 2 and Tier 3 words in class discussions",
+        "Demonstrate understanding of domain-specific literary terms"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "2.A": {
+      "code": "7_ela_1.2.1",
+      "title": "",
+      "objectives": [
+        "Identify how historical context influences an author\"s treatment of theme",
+        "Compare themes across texts from different time periods",
+        "Analyze how societal values shape thematic presentation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.2, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "3.A": {
+      "code": "7_ela_1.2.2",
+      "title": "",
+      "objectives": [
+        "Compare and contrast authorial approaches to universal themes",
+        "Examine the relationship between time period and theme development",
+        "Evaluate how cultural context affects literary interpretation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.2, ELA.7.C.2.2"
+    },
+    "4.A": {
+      "code": "7_ela_1.3.1",
+      "title": "",
+      "objectives": [
+        "Identify structural elements of various poetic forms",
+        "Analyze how sonnet structure enhances meaning",
+        "Examine the relationship between form and content in poetry"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.4, ELA.7.V.1.1"
+    },
+    "5.A": {
+      "code": "7_ela_1.3.2",
+      "title": "",
+      "objectives": [
+        "Compare effects of different poetic forms on reader interpretation",
+        "Analyze how free verse differs from structured poetry",
+        "Evaluate how poetic structure supports theme development"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.4, ELA.7.C.2.2"
+    },
+    "6.A": {
+      "code": "7_ela_1.4.1",
+      "title": "",
+      "objectives": [
+        "Identify conventions and characteristics of major literary genres",
+        "Analyze how genre expectations influence reader interpretation",
+        "Compare how different genres present similar content"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.1, ELA.7.V.1.1"
+    },
+    "7.A": {
+      "code": "7_ela_1.4.2",
+      "title": "",
+      "objectives": [
+        "Evaluate how genre characteristics shape meaning",
+        "Distinguish between fiction, nonfiction, poetry, and drama conventions",
+        "Analyze author\"s purpose in selecting a specific genre"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.1, ELA.7.C.2.2"
+    },
+    "8.A": {
+      "code": "7_ela_1.5.1",
+      "title": "",
+      "objectives": [
+        "Develop a clear thesis statement for informational writing",
+        "Organize ideas using appropriate text structures",
+        "Integrate relevant details and evidence to support main ideas"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.2, ELA.7.C.3.1"
+    },
+    "9.A": {
+      "code": "7_ela_1.5.2",
+      "title": "",
+      "objectives": [
+        "Use effective transitions to connect ideas within informational text",
+        "Maintain an objective tone throughout explanatory writing",
+        "Develop body paragraphs with supporting details and examples"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.2, ELA.7.C.3.1, ELA.7.V.1.1"
+    },
+    "10.A": {
+      "code": "7_ela_1.5.3",
+      "title": "",
+      "objectives": [
+        "Craft effective conclusions for informational essays",
+        "Revise informational writing for clarity and coherence",
+        "Apply informational writing techniques to convey complex ideas"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.2, ELA.7.C.1.5, ELA.7.C.3.1"
+    },
+    "11.A": {
+      "code": "7_ela_1.6.1",
+      "title": "",
+      "objectives": [
+        "Prepare for discussions by reading required materials",
+        "Build on others\" ideas during collaborative conversations",
+        "Ask clarifying questions to deepen understanding"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.2.2"
+    },
+    "12.A": {
+      "code": "7_ela_1.6.2",
+      "title": "",
+      "objectives": [
+        "Express disagreement respectfully in academic discussions",
+        "Support claims with evidence during collaborative conversations",
+        "Practice active listening and response strategies"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.2.2"
+    },
+    "13.A": {
+      "code": "7_ela_1.7.1",
+      "title": "",
+      "objectives": [
+        "Use dictionaries and thesauruses effectively to determine word meanings",
+        "Apply context clues to understand unfamiliar vocabulary",
+        "Utilize digital reference materials for word study"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.V.1.3"
+    },
+    "14.A": {
+      "code": "7_ela_1.8.1",
+      "title": "",
+      "objectives": [
+        "Determine meanings of multiple-meaning words using context",
+        "Identify and interpret technical vocabulary in texts",
+        "Distinguish between connotative and denotative meanings"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.4, ELA.7.V.1.3"
+    },
+    "15.A": {
+      "code": "7_ela_1.8.2",
+      "title": "",
+      "objectives": [
+        "Apply context clue strategies to determine word meanings",
+        "Analyze how word choice affects tone and meaning",
+        "Use contextual analysis to understand complex vocabulary"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.4, ELA.7.V.1.3"
+    },
+    "16.A": {
+      "code": "7_ela_1.9.1",
+      "title": "",
+      "objectives": [
+        "Identify the central idea in informational texts",
+        "Track how central ideas develop throughout a text",
+        "Analyze supporting details that reinforce main ideas"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.1, ELA.7.V.1.1"
+    },
+    "17.A": {
+      "code": "7_ela_1.9.2",
+      "title": "",
+      "objectives": [
+        "Examine how ideas unfold and connect within texts",
+        "Evaluate the development of central ideas across paragraphs",
+        "Summarize how central ideas are supported and refined"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.1, ELA.7.C.2.2"
+    },
+    "18.A": {
+      "code": "7_ela_1.10.1",
+      "title": "",
+      "objectives": [
+        "Analyze how setting influences character decisions and motivations",
+        "Examine the relationship between time/place and plot development",
+        "Evaluate how social context shapes character behavior"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "19.A": {
+      "code": "7_ela_1.10.2",
+      "title": "",
+      "objectives": [
+        "Trace how setting changes affect character development",
+        "Analyze the impact of historical and cultural setting on story events",
+        "Connect setting elements to overall theme and conflict"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1, ELA.7.C.2.2"
+    },
+    "20.A": {
+      "code": "7_ela_1.11.1",
+      "title": "",
+      "objectives": [
+        "Identify and analyze metaphors, similes, and personification",
+        "Examine the effect of imagery and symbolism on meaning",
+        "Evaluate how figurative language creates mood and tone"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.3, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "21.A": {
+      "code": "7_ela_1.11.2",
+      "title": "",
+      "objectives": [
+        "Analyze the impact of alliteration and other sound devices",
+        "Interpret how irony contributes to theme development",
+        "Evaluate author\"s purpose in using specific literary devices"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.3, ELA.7.C.2.2"
+    },
+    "22.A": {
+      "code": "7_ela_2.12.1",
+      "title": "",
+      "objectives": [
+        "Apply rules for complex sentence construction",
+        "Maintain subject-verb and pronoun-antecedent agreement",
+        "Use parallel structure in writing"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.1"
+    },
+    "23.A": {
+      "code": "7_ela_2.12.2",
+      "title": "",
+      "objectives": [
+        "Demonstrate consistent verb tense usage",
+        "Correct common grammar errors in writing",
+        "Apply standard English conventions in various writing contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.1"
+    },
+    "24.A": {
+      "code": "7_ela_2.13.1",
+      "title": "",
+      "objectives": [
+        "Apply the writing process: planning, drafting, revising, editing",
+        "Use peer review strategies to improve writing",
+        "Implement revision strategies for clarity and coherence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.5, ELA.7.C.2.2"
+    },
+    "25.A": {
+      "code": "7_ela_2.14.1",
+      "title": "",
+      "objectives": [
+        "Craft engaging narrative exposition that establishes context",
+        "Develop characters through dialogue and action",
+        "Use sensory language to enhance narrative description"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.3, ELA.7.C.3.1, ELA.7.V.1.1"
+    },
+    "26.A": {
+      "code": "7_ela_2.14.2",
+      "title": "",
+      "objectives": [
+        "Apply effective pacing techniques in narrative writing",
+        "Integrate dialogue that advances plot and reveals character",
+        "Use narrative techniques to build tension and conflict"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.3, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "27.A": {
+      "code": "7_ela_2.14.3",
+      "title": "",
+      "objectives": [
+        "Craft satisfying narrative resolutions",
+        "Revise narratives for coherence and narrative flow",
+        "Demonstrate mastery of narrative writing techniques"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.3, ELA.7.C.1.5, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "28.A": {
+      "code": "7_ela_2.15.1",
+      "title": "",
+      "objectives": [
+        "Organize presentations with clear introduction, body, and conclusion",
+        "Use appropriate volume, pace, and eye contact",
+        "Select and integrate visual aids effectively"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.2.1, ELA.7.V.1.1"
+    },
+    "29.A": {
+      "code": "7_ela_2.15.2",
+      "title": "",
+      "objectives": [
+        "Deliver oral presentations with confidence and clarity",
+        "Respond to audience questions appropriately",
+        "Evaluate and improve presentation skills through feedback"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.2.1, ELA.7.C.2.2"
+    },
+    "30.A": {
+      "code": "7_ela_2.16.1",
+      "title": "",
+      "objectives": [
+        "Identify Greek and Latin roots in academic vocabulary",
+        "Use knowledge of prefixes and suffixes to determine word meaning",
+        "Apply morphological analysis to decode unfamiliar words"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.V.1.2"
+    },
+    "31.A": {
+      "code": "7_ela_2.16.2",
+      "title": "",
+      "objectives": [
+        "Recognize word families and related terms",
+        "Use morphological knowledge to expand vocabulary",
+        "Apply root analysis to understand technical and academic terms"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.V.1.2, ELA.7.V.1.1"
+    },
+    "32.A": {
+      "code": "7_ela_2.17.1",
+      "title": "",
+      "objectives": [
+        "Assess the quality and credibility of supporting evidence",
+        "Evaluate whether evidence is relevant to the claim",
+        "Determine if sufficient evidence supports author\"s conclusions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.2, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "33.A": {
+      "code": "7_ela_2.17.2",
+      "title": "",
+      "objectives": [
+        "Distinguish between strong and weak evidence",
+        "Analyze the sufficiency of supporting details",
+        "Evaluate sources for reliability and authority"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.2, ELA.7.C.2.2"
+    },
+    "34.A": {
+      "code": "7_ela_2.18.1",
+      "title": "",
+      "objectives": [
+        "Identify claims and counterclaims in argumentative texts",
+        "Trace the development of an argument throughout a text",
+        "Analyze the reasoning used to support claims"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.4, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "35.A": {
+      "code": "7_ela_2.18.2",
+      "title": "",
+      "objectives": [
+        "Evaluate the strength of evidence supporting arguments",
+        "Identify logical fallacies in reasoning",
+        "Assess the effectiveness of counterarguments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.4, ELA.7.C.2.2"
+    },
+    "36.A": {
+      "code": "7_ela_2.18.3",
+      "title": "",
+      "objectives": [
+        "Compare multiple arguments on the same topic",
+        "Evaluate overall argument quality and persuasiveness",
+        "Analyze how authors address opposing viewpoints"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.4, ELA.7.C.2.2"
+    },
+    "37.A": {
+      "code": "7_ela_2.19.1",
+      "title": "",
+      "objectives": [
+        "Identify author\"s perspective and viewpoint in texts",
+        "Analyze how bias influences presentation of information",
+        "Examine cultural context affecting author\"s perspective"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.3, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "38.A": {
+      "code": "7_ela_2.19.2",
+      "title": "",
+      "objectives": [
+        "Compare and contrast perspectives across multiple texts",
+        "Evaluate how different viewpoints affect interpretation",
+        "Analyze the impact of cultural background on author perspective"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.3, ELA.7.C.2.2"
+    },
+    "39.A": {
+      "code": "7_ela_2.20.1",
+      "title": "",
+      "objectives": [
+        "Apply semicolon and colon usage correctly",
+        "Use commas appropriately in complex sentences",
+        "Demonstrate correct apostrophe usage for possession and contractions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.2"
+    },
+    "40.A": {
+      "code": "7_ela_2.20.2",
+      "title": "",
+      "objectives": [
+        "Apply advanced punctuation rules in writing",
+        "Correct punctuation errors in authentic texts",
+        "Use punctuation to enhance clarity and meaning"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.2"
+    },
+    "41.A": {
+      "code": "7_ela_2.21.1",
+      "title": "",
+      "objectives": [
+        "Formulate research questions to guide inquiry",
+        "Evaluate sources for credibility and relevance",
+        "Gather information from multiple reliable sources"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.4.1, ELA.7.C.2.2"
+    },
+    "42.A": {
+      "code": "7_ela_2.21.2",
+      "title": "",
+      "objectives": [
+        "Synthesize information from multiple sources",
+        "Apply proper citation techniques",
+        "Conduct research to answer complex questions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.4.1, ELA.7.V.1.1"
+    },
+    "43.A": {
+      "code": "7_ela_3.22.1",
+      "title": "",
+      "objectives": [
+        "Identify organizational structures in informational texts",
+        "Analyze how compare/contrast structure affects meaning",
+        "Evaluate effectiveness of cause/effect organization"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.3, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "44.A": {
+      "code": "7_ela_3.22.2",
+      "title": "",
+      "objectives": [
+        "Distinguish between chronological and problem/solution structures",
+        "Analyze how text structure supports author\"s purpose",
+        "Compare organizational patterns across different texts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.3, ELA.7.C.2.2"
+    },
+    "45.A": {
+      "code": "7_ela_3.23.1",
+      "title": "",
+      "objectives": [
+        "Identify universal themes across multiple texts",
+        "Analyze how themes develop throughout literary works",
+        "Interpret author\"s message through theme analysis"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.2, ELA.7.V.1.1, ELA.7.C.2.2"
+    },
+    "46.A": {
+      "code": "7_ela_3.23.2",
+      "title": "",
+      "objectives": [
+        "Compare theme development across different genres",
+        "Examine how multiple themes interact within a text",
+        "Evaluate how themes reflect cultural and historical contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.2, ELA.7.C.2.2"
+    },
+    "47.A": {
+      "code": "7_ela_3.23.3",
+      "title": "",
+      "objectives": [
+        "Synthesize thematic connections across multiple texts",
+        "Analyze how different authors approach similar themes",
+        "Evaluate the universality and relevance of themes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.2, ELA.7.C.2.2"
+    },
+    "48.A": {
+      "code": "7_ela_3.24.1",
+      "title": "",
+      "objectives": [
+        "Develop a clear thesis statement for expository writing",
+        "Integrate information from multiple sources effectively",
+        "Organize expository writing with logical structure"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.4, ELA.7.C.3.1, ELA.7.V.1.1"
+    },
+    "49.A": {
+      "code": "7_ela_3.24.2",
+      "title": "",
+      "objectives": [
+        "Synthesize information from diverse sources",
+        "Support thesis with evidence from multiple texts",
+        "Use proper citations and attribution in expository writing"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.4, ELA.7.C.3.1, ELA.7.C.4.1"
+    },
+    "50.A": {
+      "code": "7_ela_3.24.3",
+      "title": "",
+      "objectives": [
+        "Develop supporting paragraphs with integrated source material",
+        "Use transitions to connect ideas from different sources",
+        "Maintain objective tone while synthesizing information"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.4, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "51.A": {
+      "code": "7_ela_3.24.4",
+      "title": "",
+      "objectives": [
+        "Craft effective conclusions for multi-source expository essays",
+        "Revise expository writing for coherence and clarity",
+        "Demonstrate mastery of source integration and citation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.4, ELA.7.C.1.5, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "52.A": {
+      "code": "7_ela_3.25.1",
+      "title": "",
+      "objectives": [
+        "Develop clear claims for argumentative writing",
+        "Identify and address counterclaims effectively",
+        "Organize arguments with logical progression"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.3.1, ELA.7.V.1.1"
+    },
+    "53.A": {
+      "code": "7_ela_3.25.2",
+      "title": "",
+      "objectives": [
+        "Support claims with relevant and sufficient evidence",
+        "Use reasoning to connect evidence to claims",
+        "Integrate multiple pieces of evidence effectively"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "54.A": {
+      "code": "7_ela_3.25.3",
+      "title": "",
+      "objectives": [
+        "Refute counterclaims with evidence and reasoning",
+        "Maintain formal style and objective tone in arguments",
+        "Use transitions to clarify relationships between claims and evidence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.3.1, ELA.7.C.3.2, ELA.7.V.1.1"
+    },
+    "55.A": {
+      "code": "7_ela_3.25.4",
+      "title": "",
+      "objectives": [
+        "Craft persuasive conclusions that reinforce arguments",
+        "Revise argumentative writing for logical flow and persuasiveness",
+        "Apply peer feedback to strengthen arguments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.1.5, ELA.7.C.3.1, ELA.7.C.3.2, ELA.7.C.2.2"
+    },
+    "56.A": {
+      "code": "7_ela_3.25.5",
+      "title": "",
+      "objectives": [
+        "Demonstrate mastery of argumentative writing techniques",
+        "Write complete argumentative essays with claims, evidence, and reasoning",
+        "Evaluate and improve argument quality through revision"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.1.5, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "57.A": {
+      "code": "7_ela_3.26.1",
+      "title": "",
+      "objectives": [
+        "Develop focused research questions for inquiry projects",
+        "Locate and evaluate credible sources",
+        "Take effective notes from research materials"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.4.1, ELA.7.V.1.2"
+    },
+    "58.A": {
+      "code": "7_ela_3.26.2",
+      "title": "",
+      "objectives": [
+        "Synthesize research findings to answer inquiry questions",
+        "Apply proper citation format consistently",
+        "Present research findings clearly and effectively"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.4.1, ELA.7.C.2.1, ELA.7.V.1.1"
+    },
+    "59.A": {
+      "code": "7_ela_3.27.1",
+      "title": "",
+      "objectives": [
+        "Use collaborative digital platforms for group projects",
+        "Contribute effectively to shared documents",
+        "Practice digital citizenship in online collaboration"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.5.2, ELA.7.C.2.2"
+    },
+    "60.A": {
+      "code": "7_ela_3.27.2",
+      "title": "",
+      "objectives": [
+        "Coordinate tasks using collaborative technology tools",
+        "Provide constructive feedback through digital platforms",
+        "Demonstrate proficiency with collaborative technology"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.5.2, ELA.7.C.2.2"
+    },
+    "61.A": {
+      "code": "7_ela_3.28.1",
+      "title": "",
+      "objectives": [
+        "Select appropriate audio and visual elements for presentations",
+        "Integrate multimedia components to enhance meaning",
+        "Evaluate effectiveness of diverse media in presentations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.5.1, ELA.7.V.1.1"
+    },
+    "62.A": {
+      "code": "7_ela_3.29.1",
+      "title": "",
+      "objectives": [
+        "Design digital presentations with clear structure",
+        "Incorporate multimedia elements effectively",
+        "Use interactive features to engage audiences"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.4.2, ELA.7.C.5.1"
+    },
+    "63.A": {
+      "code": "7_ela_3.29.2",
+      "title": "",
+      "objectives": [
+        "Deliver polished digital presentations",
+        "Evaluate and improve digital presentation skills",
+        "Demonstrate mastery of multimedia presentation techniques"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.4.2, ELA.7.C.2.1"
+    },
+    "64.A": {
+      "code": "7_ela_3.30.1",
+      "title": "",
+      "objectives": [
+        "Review and synthesize Quarter 3 learning objectives",
+        "Demonstrate mastery of reading, writing, and research standards",
+        "Identify areas for continued growth and improvement"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.3, ELA.7.R.3.2, ELA.7.C.1.1, ELA.7.C.1.4, ELA.7.C.3.1, ELA.7.C.3.2, ELA.7.C.4.1, ELA.7.C.4.2, ELA.7.C.5.1, ELA.7.C.5.2"
+    },
+    "65.A": {
+      "code": "7_ela_4.31.1",
+      "title": "",
+      "objectives": [
+        "Review analysis of figurative language and literary devices",
+        "Identify and interpret metaphors, similes, and symbolism in texts",
+        "Evaluate how figurative language creates mood and tone"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.3, ELA.7.V.1.1"
+    },
+    "66.A": {
+      "code": "7_ela_4.32.1",
+      "title": "",
+      "objectives": [
+        "Review identification and development of central ideas",
+        "Track how central ideas unfold throughout texts",
+        "Analyze supporting details that reinforce main ideas"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.1"
+    },
+    "67.A": {
+      "code": "7_ela_4.33.1",
+      "title": "",
+      "objectives": [
+        "Review identification of claims, counterclaims, and evidence",
+        "Evaluate reasoning and identify logical fallacies",
+        "Assess the overall effectiveness of arguments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.4, ELA.7.V.1.1"
+    },
+    "68.A": {
+      "code": "7_ela_4.34.1",
+      "title": "",
+      "objectives": [
+        "Review analysis of theme development across texts",
+        "Identify universal themes and author\"s messages",
+        "Compare thematic treatment across different genres"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.2"
+    },
+    "69.A": {
+      "code": "7_ela_4.35.1",
+      "title": "",
+      "objectives": [
+        "Review analysis of setting\"s impact on characters and plot",
+        "Examine how time, place, and social context influence story events",
+        "Connect setting elements to character development"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1"
+    },
+    "70.A": {
+      "code": "7_ela_4.36.1",
+      "title": "",
+      "objectives": [
+        "Review evaluation of evidence relevance and sufficiency",
+        "Assess credibility and quality of supporting details",
+        "Distinguish between strong and weak evidence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.2.2"
+    },
+    "71.A": {
+      "code": "7_ela_4.37.1",
+      "title": "",
+      "objectives": [
+        "Review comparison of perspectives across texts",
+        "Analyze author viewpoint, bias, and cultural context",
+        "Evaluate how different perspectives affect interpretation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.3.3"
+    },
+    "72.A": {
+      "code": "7_ela_4.38.1",
+      "title": "",
+      "objectives": [
+        "Apply multiple reading standards to paired texts",
+        "Synthesize information across different genres",
+        "Practice integrated reading comprehension skills"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1, ELA.7.R.1.2, ELA.7.R.1.3, ELA.7.R.2.1, ELA.7.R.2.2, ELA.7.R.2.3, ELA.7.R.2.4, ELA.7.R.3.1, ELA.7.R.3.2, ELA.7.R.3.3, ELA.7.R.3.4"
+    },
+    "73.A": {
+      "code": "7_ela_4.38.2",
+      "title": "",
+      "objectives": [
+        "Complete F.A.S.T. format reading comprehension practice",
+        "Answer multiple-choice and evidence-based questions",
+        "Apply test-taking strategies for reading passages"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1, ELA.7.R.1.2, ELA.7.R.1.3, ELA.7.R.1.4, ELA.7.R.2.1, ELA.7.R.2.2, ELA.7.R.2.3, ELA.7.R.2.4, ELA.7.R.3.1, ELA.7.R.3.2, ELA.7.R.3.3, ELA.7.R.3.4"
+    },
+    "74.A": {
+      "code": "7_ela_4.39.1",
+      "title": "",
+      "objectives": [
+        "Review argumentative writing structure and techniques",
+        "Craft claims supported by relevant evidence",
+        "Address counterclaims with reasoning and evidence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "75.A": {
+      "code": "7_ela_4.39.2",
+      "title": "",
+      "objectives": [
+        "Write complete argumentative essays under timed conditions",
+        "Apply argumentative writing strategies efficiently",
+        "Demonstrate mastery of argumentation within time constraints"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.1.5, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "76.A": {
+      "code": "7_ela_4.40.1",
+      "title": "",
+      "objectives": [
+        "Review informational writing structure and development",
+        "Organize ideas with appropriate text structures",
+        "Integrate supporting details and maintain objective tone"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.2, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "77.A": {
+      "code": "7_ela_4.40.2",
+      "title": "",
+      "objectives": [
+        "Write informational essays under timed conditions",
+        "Apply informational writing techniques efficiently",
+        "Demonstrate mastery of explanatory writing within time limits"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.2, ELA.7.C.1.5, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "78.A": {
+      "code": "7_ela_4.41.1",
+      "title": "",
+      "objectives": [
+        "Review standard English grammar conventions",
+        "Apply complex sentence structures correctly",
+        "Maintain subject-verb agreement and parallel structure"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.1"
+    },
+    "79.A": {
+      "code": "7_ela_4.42.1",
+      "title": "",
+      "objectives": [
+        "Review standard English punctuation conventions",
+        "Apply semicolons, colons, and commas correctly",
+        "Use punctuation to enhance clarity in writing"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.2"
+    },
+    "80.A": {
+      "code": "7_ela_4.43.1",
+      "title": "",
+      "objectives": [
+        "Complete F.A.S.T. format editing tasks",
+        "Identify and correct grammar and punctuation errors",
+        "Apply language conventions in editing contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.1, ELA.7.C.3.2, ELA.7.V.1.2"
+    },
+    "81.A": {
+      "code": "7_ela_4.44.1",
+      "title": "",
+      "objectives": [
+        "Complete full-length F.A.S.T. practice test - Reading session",
+        "Apply reading comprehension strategies under test conditions",
+        "Demonstrate mastery of reading standards in assessment format"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1, ELA.7.R.1.2, ELA.7.R.1.3, ELA.7.R.1.4, ELA.7.R.2.1, ELA.7.R.2.2, ELA.7.R.2.3, ELA.7.R.2.4, ELA.7.R.3.1, ELA.7.R.3.2, ELA.7.R.3.3, ELA.7.R.3.4"
+    },
+    "82.A": {
+      "code": "7_ela_4.44.2",
+      "title": "",
+      "objectives": [
+        "Complete full-length F.A.S.T. practice test - Writing session",
+        "Produce extended written responses under test conditions",
+        "Demonstrate mastery of writing standards in assessment format"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.1.1, ELA.7.C.1.2, ELA.7.C.1.3, ELA.7.C.1.4, ELA.7.C.1.5, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "83.A": {
+      "code": "7_ela_4.44.3",
+      "title": "",
+      "objectives": [
+        "Complete full-length F.A.S.T. practice test - Language/Editing session",
+        "Apply grammar and punctuation conventions under test conditions",
+        "Demonstrate mastery of language standards in assessment format"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.C.3.1, ELA.7.C.3.2, ELA.7.V.1.1, ELA.7.V.1.2, ELA.7.V.1.3"
+    },
+    "84.A": {
+      "code": "7_ela_4.45.1",
+      "title": "",
+      "objectives": [
+        "Review F.A.S.T. practice test results and identify areas for improvement",
+        "Apply targeted remediation strategies for challenging standards",
+        "Practice test-taking strategies and time management"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1, ELA.7.R.2.1, ELA.7.R.2.4, ELA.7.C.1.1, ELA.7.C.1.2, ELA.7.C.3.1, ELA.7.C.3.2"
+    },
+    "85.A": {
+      "code": "7_ela_4.46.1",
+      "title": "",
+      "objectives": [
+        "Engage in independent reading projects based on student interests",
+        "Provide peer tutoring and support for classmates",
+        "Explore enrichment activities and preview Grade 8 standards"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "ELA.7.R.1.1, ELA.7.R.1.2, ELA.7.R.1.3, ELA.7.R.2.1, ELA.7.R.3.2, ELA.7.C.1.1, ELA.7.C.1.2, ELA.7.C.2.2"
+    }
+  }
+}

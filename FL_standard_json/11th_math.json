@@ -1,0 +1,1193 @@
+{
+  "11th_math": {
+    "1.A": {
+      "code": "11_math_1.1.1",
+      "title": "",
+      "objectives": [
+        "Compare and contrast polynomial, rational, exponential, logarithmic, and trigonometric function families",
+        "Identify characteristics that distinguish different function families",
+        "Analyze the general behavior of various function types"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.1.1"
+    },
+    "2.A": {
+      "code": "11_math_1.2.1",
+      "title": "",
+      "objectives": [
+        "Determine the domain and range of functions",
+        "Identify x-intercepts and y-intercepts of functions",
+        "Locate and classify asymptotes (vertical, horizontal, and oblique)",
+        "Analyze other key features of function graphs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.1.2"
+    },
+    "3.A": {
+      "code": "11_math_1.3.1",
+      "title": "",
+      "objectives": [
+        "Analyze the end behavior of polynomial and rational functions",
+        "Evaluate limits at infinity",
+        "Use limit notation to describe function behavior",
+        "Connect end behavior to degree and leading coefficient"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.1.3"
+    },
+    "4.A": {
+      "code": "11_math_1.4.1",
+      "title": "",
+      "objectives": [
+        "Determine where functions are continuous",
+        "Identify types of discontinuities (removable, jump, infinite)",
+        "Analyze the continuity of piecewise functions",
+        "Apply the definition of continuity at a point"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.1.4"
+    },
+    "5.A": {
+      "code": "11_math_1.5.1",
+      "title": "",
+      "objectives": [
+        "Calculate average rate of change over an interval",
+        "Interpret average rate of change in context",
+        "Compare rates of change for different functions",
+        "Connect average rate of change to slope of secant lines"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.1.5"
+    },
+    "6.A": {
+      "code": "11_math_1.6.1",
+      "title": "",
+      "objectives": [
+        "Add and subtract functions algebraically",
+        "Multiply and divide functions",
+        "Determine the domain of combined functions",
+        "Simplify expressions involving function operations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.2.1"
+    },
+    "7.A": {
+      "code": "11_math_1.7.1",
+      "title": "",
+      "objectives": [
+        "Form composite functions from two or more functions",
+        "Evaluate composite functions",
+        "Determine the domain of composite functions",
+        "Decompose functions into simpler component functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.2.2"
+    },
+    "8.A": {
+      "code": "11_math_1.8.1",
+      "title": "",
+      "objectives": [
+        "Find inverse functions algebraically by switching x and y",
+        "Graph inverse functions using reflection over y = x",
+        "Determine if a function has an inverse",
+        "Restrict domains to create invertible functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.2.3"
+    },
+    "9.A": {
+      "code": "11_math_1.9.1",
+      "title": "",
+      "objectives": [
+        "Verify inverse relationships using composition",
+        "Confirm that f(g(x)) = x and g(f(x)) = x for inverses",
+        "Apply horizontal and vertical shifts to parent functions",
+        "Determine the equation of shifted functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.2.4, MA.912.F.3.1"
+    },
+    "10.A": {
+      "code": "11_math_1.10.1",
+      "title": "",
+      "objectives": [
+        "Apply vertical stretches and compressions to functions",
+        "Apply horizontal stretches and compressions to functions",
+        "Distinguish between stretches and compressions",
+        "Determine transformation parameters from graphs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.3.2"
+    },
+    "11.A": {
+      "code": "11_math_1.11.1",
+      "title": "",
+      "objectives": [
+        "Reflect functions over the x-axis and y-axis",
+        "Combine multiple transformations in sequence",
+        "Write equations of transformed functions",
+        "Graph functions using multiple transformations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.F.3.3, MA.912.F.3.4"
+    },
+    "12.A": {
+      "code": "11_math_1.12.1",
+      "title": "",
+      "objectives": [
+        "Find zeros of polynomial functions by factoring",
+        "Use the Rational Root Theorem to identify possible zeros",
+        "Apply synthetic division to find zeros",
+        "Determine multiplicity of zeros"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.5.1"
+    },
+    "13.A": {
+      "code": "11_math_1.12.2",
+      "title": "",
+      "objectives": [
+        "Find complex zeros using the quadratic formula",
+        "Use graphing technology to approximate zeros",
+        "Verify zeros algebraically and graphically",
+        "Write polynomial functions given their zeros"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.5.1"
+    },
+    "14.A": {
+      "code": "11_math_1.13.1",
+      "title": "",
+      "objectives": [
+        "Apply the Fundamental Theorem of Algebra",
+        "Determine the number of zeros based on degree",
+        "Identify real and complex zeros",
+        "Relate the theorem to factored form of polynomials"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.5.2"
+    },
+    "15.A": {
+      "code": "11_math_1.14.1",
+      "title": "",
+      "objectives": [
+        "Apply the Remainder Theorem to evaluate polynomials",
+        "Use the Factor Theorem to determine factors",
+        "Verify factors using synthetic division",
+        "Find remaining factors after identifying one zero"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.5.3"
+    },
+    "16.A": {
+      "code": "11_math_1.15.1",
+      "title": "",
+      "objectives": [
+        "Identify end behavior of polynomial functions",
+        "Determine turning points and local extrema",
+        "Sketch graphs using zeros and end behavior",
+        "Analyze the effect of multiplicity on graph shape"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.5.4"
+    },
+    "17.A": {
+      "code": "11_math_1.16.1",
+      "title": "",
+      "objectives": [
+        "Solve polynomial inequalities algebraically",
+        "Use sign analysis to determine solution intervals",
+        "Graph polynomial inequalities",
+        "Express solutions using interval notation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.5.5"
+    },
+    "18.A": {
+      "code": "11_math_1.17.1",
+      "title": "",
+      "objectives": [
+        "Identify vertical asymptotes by finding zeros of the denominator",
+        "Determine horizontal asymptotes using degree comparison",
+        "Find oblique (slant) asymptotes using polynomial division",
+        "Distinguish between different types of asymptotes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.6.1, MA.912.AR.6.2"
+    },
+    "19.A": {
+      "code": "11_math_1.18.1",
+      "title": "",
+      "objectives": [
+        "Identify all key features of rational functions",
+        "Plot asymptotes, intercepts, and holes",
+        "Sketch complete graphs of rational functions",
+        "Analyze behavior near asymptotes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.6.3"
+    },
+    "20.A": {
+      "code": "11_math_1.19.1",
+      "title": "",
+      "objectives": [
+        "Solve rational equations by finding common denominators",
+        "Check for extraneous solutions",
+        "Solve rational inequalities using sign analysis",
+        "Model real-world situations with rational functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.6.4, MA.912.AR.6.5"
+    },
+    "21.A": {
+      "code": "11_math_1.20.1",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 1 concepts and standards",
+        "Synthesize understanding of functions and transformations",
+        "Apply polynomial and rational function concepts",
+        "Demonstrate mastery through comprehensive assessment"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": ""
+    },
+    "22.A": {
+      "code": "11_math_2.21.1",
+      "title": "",
+      "objectives": [
+        "Graph exponential functions and identify key features",
+        "Graph logarithmic functions and identify key features",
+        "Compare exponential and logarithmic graphs",
+        "Identify asymptotes, domain, and range"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.7.1"
+    },
+    "23.A": {
+      "code": "11_math_2.21.2",
+      "title": "",
+      "objectives": [
+        "Apply transformations to exponential and logarithmic functions",
+        "Analyze the effect of parameters on graph shape",
+        "Sketch graphs using key points and asymptotes",
+        "Use graphing technology to verify transformations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.7.1"
+    },
+    "24.A": {
+      "code": "11_math_2.22.1",
+      "title": "",
+      "objectives": [
+        "Convert from exponential form to logarithmic form",
+        "Convert from logarithmic form to exponential form",
+        "Recognize the inverse relationship between forms",
+        "Solve simple equations using both forms"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.7.2"
+    },
+    "25.A": {
+      "code": "11_math_2.23.1",
+      "title": "",
+      "objectives": [
+        "Apply the product property of logarithms",
+        "Apply the quotient property of logarithms",
+        "Apply the power property of logarithms",
+        "Expand and condense logarithmic expressions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.7.3"
+    },
+    "26.A": {
+      "code": "11_math_2.24.1",
+      "title": "",
+      "objectives": [
+        "Solve exponential equations using logarithms",
+        "Solve logarithmic equations using exponential form",
+        "Apply properties of logarithms to solve equations",
+        "Check solutions for validity"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.7.4"
+    },
+    "27.A": {
+      "code": "11_math_2.24.2",
+      "title": "",
+      "objectives": [
+        "Solve multi-step exponential and logarithmic equations",
+        "Use change of base formula when necessary",
+        "Apply equations to real-world contexts",
+        "Verify solutions algebraically and graphically"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.7.4"
+    },
+    "28.A": {
+      "code": "11_math_2.25.1",
+      "title": "",
+      "objectives": [
+        "Model exponential growth situations",
+        "Model exponential decay situations",
+        "Use the natural logarithm and the constant e",
+        "Apply continuous growth and decay formulas"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.7.5, MA.912.AR.7.6"
+    },
+    "29.A": {
+      "code": "11_math_2.26.1",
+      "title": "",
+      "objectives": [
+        "Define sine, cosine, and tangent ratios for acute angles",
+        "Define cosecant, secant, and cotangent ratios",
+        "Solve right triangles using trigonometric ratios",
+        "Apply trigonometry to real-world right triangle problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.1"
+    },
+    "30.A": {
+      "code": "11_math_2.27.1",
+      "title": "",
+      "objectives": [
+        "Understand the unit circle definition of trigonometric functions",
+        "Identify coordinates of special angles on the unit circle",
+        "Extend trigonometric ratios to all four quadrants",
+        "Use reference angles to evaluate trigonometric functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.2"
+    },
+    "31.A": {
+      "code": "11_math_2.27.2",
+      "title": "",
+      "objectives": [
+        "Apply the unit circle to find exact values",
+        "Determine signs of trigonometric functions by quadrant",
+        "Convert between degrees and radians",
+        "Evaluate trigonometric functions for coterminal angles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.2"
+    },
+    "32.A": {
+      "code": "11_math_2.28.1",
+      "title": "",
+      "objectives": [
+        "Evaluate trigonometric functions for any angle",
+        "Use calculator to find approximate values",
+        "Apply trigonometric functions to angles beyond 360 degrees",
+        "Solve for angles given trigonometric values"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.3"
+    },
+    "33.A": {
+      "code": "11_math_2.29.1",
+      "title": "",
+      "objectives": [
+        "Graph sine and cosine functions",
+        "Identify amplitude, period, and midline",
+        "Graph tangent, cotangent, secant, and cosecant functions",
+        "Identify vertical asymptotes of trigonometric functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.4"
+    },
+    "34.A": {
+      "code": "11_math_2.29.2",
+      "title": "",
+      "objectives": [
+        "Apply transformations to trigonometric functions",
+        "Determine phase shift and vertical shift",
+        "Write equations of transformed trigonometric functions",
+        "Model periodic phenomena using trigonometric functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.4"
+    },
+    "35.A": {
+      "code": "11_math_2.30.1",
+      "title": "",
+      "objectives": [
+        "Solve trigonometric equations algebraically",
+        "Find all solutions within a given interval",
+        "Use inverse operations to isolate trigonometric functions",
+        "Verify solutions using substitution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.5"
+    },
+    "36.A": {
+      "code": "11_math_2.31.1",
+      "title": "",
+      "objectives": [
+        "Understand inverse trigonometric functions and their restrictions",
+        "Evaluate inverse sine, cosine, and tangent",
+        "Apply inverse trigonometric functions to solve equations",
+        "Determine appropriate domains and ranges for inverse functions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.1.6"
+    },
+    "37.A": {
+      "code": "11_math_2.32.1",
+      "title": "",
+      "objectives": [
+        "Prove the Pythagorean identity sin²θ + cos²θ = 1",
+        "Derive and prove 1 + tan²θ = sec²θ",
+        "Derive and prove 1 + cot²θ = csc²θ",
+        "Apply Pythagorean identities to simplify expressions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.2.1"
+    },
+    "38.A": {
+      "code": "11_math_2.33.1",
+      "title": "",
+      "objectives": [
+        "Prove sum formulas for sine and cosine",
+        "Prove difference formulas for sine and cosine",
+        "Apply sum and difference formulas to find exact values",
+        "Use formulas to simplify trigonometric expressions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.2.2"
+    },
+    "39.A": {
+      "code": "11_math_2.33.2",
+      "title": "",
+      "objectives": [
+        "Derive sum and difference formulas for tangent",
+        "Apply formulas to solve trigonometric equations",
+        "Verify identities using sum and difference formulas",
+        "Prove compound angle identities"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.2.2"
+    },
+    "40.A": {
+      "code": "11_math_2.34.1",
+      "title": "",
+      "objectives": [
+        "Prove double-angle formulas for sine, cosine, and tangent",
+        "Prove half-angle formulas for sine, cosine, and tangent",
+        "Apply double-angle formulas to simplify expressions",
+        "Apply half-angle formulas to find exact values"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.2.3"
+    },
+    "41.A": {
+      "code": "11_math_2.35.1",
+      "title": "",
+      "objectives": [
+        "Use identities to simplify complex trigonometric expressions",
+        "Verify trigonometric identities algebraically",
+        "Choose appropriate identities for simplification",
+        "Apply multiple identities in sequence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.2.4"
+    },
+    "42.A": {
+      "code": "11_math_2.36.1",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 2 concepts and standards",
+        "Synthesize understanding of exponential and logarithmic functions",
+        "Apply trigonometric functions and identities",
+        "Demonstrate mastery through comprehensive assessment"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": ""
+    },
+    "43.A": {
+      "code": "11_math_3.37.1",
+      "title": "",
+      "objectives": [
+        "Apply the Law of Sines to solve oblique triangles",
+        "Determine when to use the Law of Sines (AAS, ASA cases)",
+        "Identify ambiguous case (SSA) situations",
+        "Solve real-world problems using Law of Sines"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.3.1"
+    },
+    "44.A": {
+      "code": "11_math_3.37.2",
+      "title": "",
+      "objectives": [
+        "Solve the ambiguous case of the Law of Sines",
+        "Determine the number of possible triangles",
+        "Find all possible solutions when they exist",
+        "Apply Law of Sines to complex problem situations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.3.1"
+    },
+    "45.A": {
+      "code": "11_math_3.38.1",
+      "title": "",
+      "objectives": [
+        "Apply the Law of Cosines to solve oblique triangles",
+        "Determine when to use the Law of Cosines (SAS, SSS cases)",
+        "Find angles using the Law of Cosines",
+        "Solve real-world problems using Law of Cosines"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.3.2"
+    },
+    "46.A": {
+      "code": "11_math_3.39.1",
+      "title": "",
+      "objectives": [
+        "Model periodic phenomena using trigonometric functions",
+        "Determine appropriate amplitude and period for real-world data",
+        "Fit sinusoidal models to data",
+        "Interpret parameters in context of the situation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.3.3"
+    },
+    "47.A": {
+      "code": "11_math_3.40.1",
+      "title": "",
+      "objectives": [
+        "Solve navigation problems using trigonometry",
+        "Apply bearings and angles of elevation/depression",
+        "Solve surveying problems involving triangulation",
+        "Use trigonometry to find distances and heights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.T.3.4"
+    },
+    "48.A": {
+      "code": "11_math_3.41.1",
+      "title": "",
+      "objectives": [
+        "Derive the standard equation of a circle",
+        "Write equations of circles given center and radius",
+        "Identify center and radius from an equation",
+        "Graph circles from their equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.1"
+    },
+    "49.A": {
+      "code": "11_math_3.42.1",
+      "title": "",
+      "objectives": [
+        "Derive the standard equation of a parabola",
+        "Identify the vertex, focus, and directrix",
+        "Write equations of parabolas with different orientations",
+        "Determine the axis of symmetry"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.2"
+    },
+    "50.A": {
+      "code": "11_math_3.42.2",
+      "title": "",
+      "objectives": [
+        "Graph parabolas using key features",
+        "Find the focal width of a parabola",
+        "Apply parabolas to real-world situations",
+        "Convert between different forms of parabola equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.2"
+    },
+    "51.A": {
+      "code": "11_math_3.43.1",
+      "title": "",
+      "objectives": [
+        "Derive the standard equation of an ellipse",
+        "Identify center, vertices, and co-vertices",
+        "Determine the foci of an ellipse",
+        "Find the major and minor axes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.3"
+    },
+    "52.A": {
+      "code": "11_math_3.43.2",
+      "title": "",
+      "objectives": [
+        "Graph ellipses with different orientations",
+        "Calculate eccentricity of an ellipse",
+        "Write equations of ellipses given key features",
+        "Apply ellipses to real-world situations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.3"
+    },
+    "53.A": {
+      "code": "11_math_3.44.1",
+      "title": "",
+      "objectives": [
+        "Derive the standard equation of a hyperbola",
+        "Identify center, vertices, and foci",
+        "Determine the transverse and conjugate axes",
+        "Find equations of asymptotes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.4"
+    },
+    "54.A": {
+      "code": "11_math_3.44.2",
+      "title": "",
+      "objectives": [
+        "Graph hyperbolas with different orientations",
+        "Sketch asymptotes and use them to graph hyperbolas",
+        "Calculate eccentricity of a hyperbola",
+        "Write equations of hyperbolas given key features"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.4"
+    },
+    "55.A": {
+      "code": "11_math_3.45.1",
+      "title": "",
+      "objectives": [
+        "Complete the square to convert general form to standard form",
+        "Identify the type of conic from an equation",
+        "Determine key features after completing the square",
+        "Recognize degenerate conics"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.5"
+    },
+    "56.A": {
+      "code": "11_math_3.46.1",
+      "title": "",
+      "objectives": [
+        "Graph circles, parabolas, ellipses, and hyperbolas",
+        "Use technology to verify graphs of conic sections",
+        "Identify conics from their graphs",
+        "Analyze the effects of parameter changes on graphs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.6"
+    },
+    "57.A": {
+      "code": "11_math_3.47.1",
+      "title": "",
+      "objectives": [
+        "Solve systems of equations involving conics algebraically",
+        "Find intersection points of conics",
+        "Interpret solutions in context",
+        "Use substitution and elimination methods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.7.7"
+    },
+    "58.A": {
+      "code": "11_math_3.48.1",
+      "title": "",
+      "objectives": [
+        "Represent vectors geometrically as directed line segments",
+        "Represent vectors algebraically using component form",
+        "Find magnitude and direction of vectors",
+        "Write vectors in unit vector notation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.8.1"
+    },
+    "59.A": {
+      "code": "11_math_3.49.1",
+      "title": "",
+      "objectives": [
+        "Add vectors geometrically using the parallelogram method",
+        "Add vectors algebraically by adding components",
+        "Subtract vectors geometrically and algebraically",
+        "Apply vector addition to displacement problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.8.2"
+    },
+    "60.A": {
+      "code": "11_math_3.50.1",
+      "title": "",
+      "objectives": [
+        "Multiply vectors by scalar quantities",
+        "Understand the geometric effect of scalar multiplication",
+        "Find unit vectors in the direction of given vectors",
+        "Apply scalar multiplication to real-world contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.8.3"
+    },
+    "61.A": {
+      "code": "11_math_3.51.1",
+      "title": "",
+      "objectives": [
+        "Calculate the dot product of two vectors",
+        "Use the dot product to find angles between vectors",
+        "Determine if vectors are orthogonal using dot product",
+        "Find vector projections using dot product"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.8.4"
+    },
+    "62.A": {
+      "code": "11_math_3.52.1",
+      "title": "",
+      "objectives": [
+        "Apply vectors to force problems in physics",
+        "Resolve forces into components",
+        "Find resultant forces using vector addition",
+        "Solve equilibrium problems using vectors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.8.5"
+    },
+    "63.A": {
+      "code": "11_math_3.52.2",
+      "title": "",
+      "objectives": [
+        "Apply vectors to velocity and acceleration problems",
+        "Model motion using vector quantities",
+        "Solve navigation problems using vectors",
+        "Analyze real-world applications of vector concepts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.8.5"
+    },
+    "64.A": {
+      "code": "11_math_3.53.1",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 3 concepts and standards",
+        "Synthesize understanding of trigonometric applications",
+        "Apply conic sections and vector concepts",
+        "Demonstrate mastery through comprehensive assessment"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": ""
+    },
+    "65.A": {
+      "code": "11_math_4.54.1",
+      "title": "",
+      "objectives": [
+        "Understand parametric equations and their relationship to x and y",
+        "Graph curves defined by parametric equations",
+        "Evaluate parametric equations at specific parameter values",
+        "Determine the orientation of parametric curves"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.9.1"
+    },
+    "66.A": {
+      "code": "11_math_4.55.1",
+      "title": "",
+      "objectives": [
+        "Eliminate the parameter to convert to rectangular form",
+        "Convert rectangular equations to parametric form",
+        "Recognize that multiple parametric forms can represent the same curve",
+        "Choose appropriate parametric representations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.9.2"
+    },
+    "67.A": {
+      "code": "11_math_4.56.1",
+      "title": "",
+      "objectives": [
+        "Model projectile motion using parametric equations",
+        "Represent motion along a path parametrically",
+        "Analyze velocity and position using parametric equations",
+        "Apply parametric equations to real-world motion problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.9.3"
+    },
+    "68.A": {
+      "code": "11_math_4.57.1",
+      "title": "",
+      "objectives": [
+        "Understand the polar coordinate system",
+        "Convert from polar coordinates to rectangular coordinates",
+        "Convert from rectangular coordinates to polar coordinates",
+        "Plot points using polar coordinates"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.10.1"
+    },
+    "69.A": {
+      "code": "11_math_4.58.1",
+      "title": "",
+      "objectives": [
+        "Graph polar equations including circles and spirals",
+        "Graph rose curves and limaçons",
+        "Identify symmetry in polar graphs",
+        "Use technology to verify polar graphs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.10.2"
+    },
+    "70.A": {
+      "code": "11_math_4.58.2",
+      "title": "",
+      "objectives": [
+        "Graph lemniscates and cardioids",
+        "Analyze the effects of parameters on polar graphs",
+        "Determine key features of polar curves",
+        "Convert between polar and rectangular forms of equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.10.2"
+    },
+    "71.A": {
+      "code": "11_math_4.59.1",
+      "title": "",
+      "objectives": [
+        "Calculate area enclosed by polar curves using integration",
+        "Find area of sectors in polar coordinates",
+        "Determine area between two polar curves",
+        "Apply polar area formulas to real-world situations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.GR.10.3"
+    },
+    "72.A": {
+      "code": "11_math_4.60.1",
+      "title": "",
+      "objectives": [
+        "Add, subtract, multiply, and divide complex numbers",
+        "Simplify powers of i",
+        "Find complex conjugates",
+        "Solve equations with complex solutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.NSO.4.1"
+    },
+    "73.A": {
+      "code": "11_math_4.61.1",
+      "title": "",
+      "objectives": [
+        "Graph complex numbers on the complex plane",
+        "Find the absolute value (modulus) of complex numbers",
+        "Add and subtract complex numbers geometrically",
+        "Represent complex numbers as vectors"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.NSO.4.2"
+    },
+    "74.A": {
+      "code": "11_math_4.62.1",
+      "title": "",
+      "objectives": [
+        "Convert complex numbers from rectangular to polar form",
+        "Express complex numbers using modulus and argument",
+        "Convert from polar form to rectangular form",
+        "Understand the geometric interpretation of polar form"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.NSO.4.3"
+    },
+    "75.A": {
+      "code": "11_math_4.63.1",
+      "title": "",
+      "objectives": [
+        "Apply De Moivre\"s Theorem to find powers of complex numbers",
+        "Simplify expressions using De Moivre\"s Theorem",
+        "Understand the geometric interpretation of the theorem",
+        "Use polar form to multiply and divide complex numbers"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.NSO.4.4"
+    },
+    "76.A": {
+      "code": "11_math_4.64.1",
+      "title": "",
+      "objectives": [
+        "Find nth roots of complex numbers",
+        "Apply De Moivre\"s Theorem to find roots",
+        "Plot all nth roots on the complex plane",
+        "Solve equations using complex roots"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.NSO.4.5"
+    },
+    "77.A": {
+      "code": "11_math_4.65.1",
+      "title": "",
+      "objectives": [
+        "Identify arithmetic sequences and find common differences",
+        "Write explicit and recursive formulas for arithmetic sequences",
+        "Identify geometric sequences and find common ratios",
+        "Write explicit and recursive formulas for geometric sequences"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.8.1, MA.912.AR.8.2"
+    },
+    "78.A": {
+      "code": "11_math_4.66.1",
+      "title": "",
+      "objectives": [
+        "Derive explicit formulas from recursive formulas",
+        "Derive recursive formulas from explicit formulas",
+        "Apply formulas to find specific terms",
+        "Model real-world situations with sequences"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.8.3"
+    },
+    "79.A": {
+      "code": "11_math_4.67.1",
+      "title": "",
+      "objectives": [
+        "Calculate sums of finite arithmetic series",
+        "Calculate sums of finite geometric series",
+        "Apply series formulas to problem situations",
+        "Use summation notation correctly"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.8.4"
+    },
+    "80.A": {
+      "code": "11_math_4.68.1",
+      "title": "",
+      "objectives": [
+        "Determine convergence of infinite geometric series",
+        "Calculate sums of convergent infinite series",
+        "Identify divergent series",
+        "Apply convergence tests to series"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.8.5"
+    },
+    "81.A": {
+      "code": "11_math_4.69.1",
+      "title": "",
+      "objectives": [
+        "Use summation notation to represent series",
+        "Expand expressions written in summation notation",
+        "Write series using sigma notation",
+        "Manipulate summation expressions algebraically"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.AR.8.6"
+    },
+    "82.A": {
+      "code": "11_math_4.70.1",
+      "title": "",
+      "objectives": [
+        "Evaluate limits graphically by analyzing function behavior",
+        "Estimate limits from tables of values",
+        "Evaluate limits numerically using successive approximations",
+        "Understand one-sided and two-sided limits"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.C.1.1, MA.912.C.1.2"
+    },
+    "83.A": {
+      "code": "11_math_4.71.1",
+      "title": "",
+      "objectives": [
+        "Evaluate limits algebraically using direct substitution",
+        "Apply limit laws and properties",
+        "Evaluate limits involving indeterminate forms",
+        "Use algebraic techniques to simplify before taking limits"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.C.1.3"
+    },
+    "84.A": {
+      "code": "11_math_4.72.1",
+      "title": "",
+      "objectives": [
+        "Determine continuity at a point using limits",
+        "Identify types of discontinuities",
+        "Find instantaneous rate of change as a limit",
+        "Connect instantaneous rate of change to slope of tangent line"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.912.C.1.4, MA.912.C.1.5"
+    },
+    "85.A": {
+      "code": "11_math_4.73.1",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 4 and year-long concepts",
+        "Synthesize understanding of parametric and polar equations",
+        "Apply complex numbers, sequences, and limits",
+        "Prepare for CLEP examination and demonstrate comprehensive mastery"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": ""
+    }
+  }
+}

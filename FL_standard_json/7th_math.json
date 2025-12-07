@@ -1,0 +1,1208 @@
+{
+  "7th_math": {
+    "1.B": {
+      "code": "7_math_1.1.1",
+      "title": "",
+      "objectives": [
+        "Define irrational numbers and distinguish them from rational numbers",
+        "Identify examples of irrational numbers (π, √2, etc.)",
+        "Locate irrational numbers on a number line",
+        "Understand that irrational numbers have non-repeating, non-terminating decimal expansions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.1"
+    },
+    "2.B": {
+      "code": "7_math_1.1.2",
+      "title": "",
+      "objectives": [
+        "Approximate irrational numbers using decimal expansions",
+        "Plot irrational numbers on a number line with precision",
+        "Compare irrational numbers to rational benchmarks",
+        "Use technology to visualize irrational number placement"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.1"
+    },
+    "3.B": {
+      "code": "7_math_1.2.1",
+      "title": "",
+      "objectives": [
+        "Plot rational and irrational numbers on the same number line",
+        "Order sets of mixed rational and irrational numbers",
+        "Use inequalities to compare rational and irrational numbers",
+        "Apply estimation strategies for ordering"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.2"
+    },
+    "4.B": {
+      "code": "7_math_1.2.2",
+      "title": "",
+      "objectives": [
+        "Compare and contrast rational and irrational numbers",
+        "Understand the real number system hierarchy",
+        "Use multiple representations to compare numbers",
+        "Apply comparison skills to real-world contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.2"
+    },
+    "5.B": {
+      "code": "7_math_1.3.1",
+      "title": "",
+      "objectives": [
+        "Apply the product of powers property (a^m × a^n = a^(m+n))",
+        "Apply the quotient of powers property (a^m ÷ a^n = a^(m-n))",
+        "Understand integer exponents including negative exponents",
+        "Recognize patterns in exponential expressions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.3"
+    },
+    "6.B": {
+      "code": "7_math_1.3.2",
+      "title": "",
+      "objectives": [
+        "Apply the power of a power property ((a^m)^n = a^(mn))",
+        "Apply the power of a product property ((ab)^n = a^n × b^n)",
+        "Work with zero and negative exponents",
+        "Simplify complex exponential expressions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.3"
+    },
+    "7.B": {
+      "code": "7_math_1.4.1",
+      "title": "",
+      "objectives": [
+        "Understand the structure of scientific notation (a × 10^n)",
+        "Convert standard form numbers to scientific notation",
+        "Identify when scientific notation is appropriate",
+        "Express very large numbers in scientific notation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.4"
+    },
+    "8.B": {
+      "code": "7_math_1.4.2",
+      "title": "",
+      "objectives": [
+        "Convert scientific notation to standard form",
+        "Express very small numbers in scientific notation",
+        "Compare numbers written in scientific notation",
+        "Apply scientific notation to science contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.4"
+    },
+    "9.B": {
+      "code": "7_math_1.5.1",
+      "title": "",
+      "objectives": [
+        "Multiply numbers in scientific notation",
+        "Apply exponent laws to scientific notation",
+        "Express products in proper scientific notation form",
+        "Solve real-world multiplication problems using scientific notation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.5"
+    },
+    "10.B": {
+      "code": "7_math_1.5.2",
+      "title": "",
+      "objectives": [
+        "Divide numbers in scientific notation",
+        "Apply quotient of powers to scientific notation",
+        "Express quotients in proper scientific notation form",
+        "Solve real-world division problems using scientific notation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.5"
+    },
+    "11.B": {
+      "code": "7_math_1.6.1",
+      "title": "",
+      "objectives": [
+        "Apply scientific notation to astronomy and space science",
+        "Apply scientific notation to microbiology and chemistry",
+        "Solve multi-step problems involving scientific notation",
+        "Interpret scientific notation in authentic contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.6"
+    },
+    "12.B": {
+      "code": "7_math_1.7.1",
+      "title": "",
+      "objectives": [
+        "Apply order of operations (PEMDAS) to complex expressions",
+        "Evaluate expressions with grouping symbols",
+        "Work with nested parentheses and brackets",
+        "Combine multiple operations in correct sequence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.7"
+    },
+    "13.B": {
+      "code": "7_math_1.7.2",
+      "title": "",
+      "objectives": [
+        "Evaluate expressions with exponents and radicals",
+        "Apply order of operations to real-world scenarios",
+        "Identify and correct order of operations errors",
+        "Solve problems requiring multiple operational steps"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.7"
+    },
+    "14.B": {
+      "code": "7_math_1.8.1",
+      "title": "",
+      "objectives": [
+        "Apply Laws of Exponents to generate equivalent algebraic expressions",
+        "Simplify algebraic expressions with exponents",
+        "Recognize equivalent forms of exponential expressions",
+        "Use exponent properties with variables"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.1.1"
+    },
+    "15.B": {
+      "code": "7_math_1.8.2",
+      "title": "",
+      "objectives": [
+        "Combine multiple exponent properties in one problem",
+        "Simplify expressions with negative and zero exponents",
+        "Generate equivalent expressions using exponent laws",
+        "Apply exponent properties to solve algebraic problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.1.1"
+    },
+    "16.B": {
+      "code": "7_math_1.9.1",
+      "title": "",
+      "objectives": [
+        "Apply distributive property to multiply linear expressions",
+        "Multiply a monomial by a binomial",
+        "Understand the area model for multiplication",
+        "Recognize properties of operations in multiplication"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.1.2"
+    },
+    "17.B": {
+      "code": "7_math_1.9.2",
+      "title": "",
+      "objectives": [
+        "Multiply two binomials using FOIL or area model",
+        "Apply properties of operations systematically",
+        "Simplify products of linear expressions",
+        "Connect multiplication to real-world applications"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.1.2"
+    },
+    "18.B": {
+      "code": "7_math_1.10.1",
+      "title": "",
+      "objectives": [
+        "Identify the greatest common factor (GCF) in algebraic expressions",
+        "Factor out common monomial factors",
+        "Understand factoring as the reverse of distribution",
+        "Recognize when expressions can be factored"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.1.3"
+    },
+    "19.B": {
+      "code": "7_math_1.10.2",
+      "title": "",
+      "objectives": [
+        "Factor algebraic expressions completely",
+        "Apply factoring to simplify expressions",
+        "Check factoring by multiplying",
+        "Use factoring in problem-solving contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.1.3"
+    },
+    "20.B": {
+      "code": "7_math_1.11.1",
+      "title": "",
+      "objectives": [
+        "Solve multi-step linear equations with variables on both sides",
+        "Apply inverse operations systematically",
+        "Combine like terms before solving",
+        "Understand the goal of isolating the variable"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.2.1"
+    },
+    "21.B": {
+      "code": "7_math_1.11.2",
+      "title": "",
+      "objectives": [
+        "Solve equations requiring distribution and combining like terms",
+        "Solve equations with variables on both sides",
+        "Identify equations with one solution, no solution, or infinite solutions",
+        "Apply equation solving to real-world problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.2.1"
+    },
+    "22.B": {
+      "code": "7_math_1.review",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 1 standards and concepts",
+        "Demonstrate mastery of irrational numbers and real number system",
+        "Apply exponent laws and scientific notation",
+        "Solve algebraic equations and simplify expressions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.1, MA.8.NSO.1.2, MA.8.NSO.1.3, MA.8.NSO.1.4, MA.8.NSO.1.5, MA.8.NSO.1.6, MA.8.NSO.1.7, MA.8.AR.1.1, MA.8.AR.1.2, MA.8.AR.1.3, MA.8.AR.2.1"
+    },
+    "23.B": {
+      "code": "7_math_2.1.1",
+      "title": "",
+      "objectives": [
+        "Determine if a linear relationship is proportional",
+        "Identify characteristics of proportional relationships",
+        "Recognize that proportional relationships pass through the origin",
+        "Calculate unit rates from proportional relationships"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.1"
+    },
+    "24.B": {
+      "code": "7_math_2.1.2",
+      "title": "",
+      "objectives": [
+        "Use tables to determine proportionality",
+        "Use graphs to determine proportionality",
+        "Calculate and compare ratios to test proportionality",
+        "Apply proportionality concepts to real-world situations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.1"
+    },
+    "25.B": {
+      "code": "7_math_2.2.1",
+      "title": "",
+      "objectives": [
+        "Define slope as rate of change",
+        "Determine slope from tables using rise over run",
+        "Calculate slope from two ordered pairs",
+        "Understand slope as a measure of steepness"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.2"
+    },
+    "26.B": {
+      "code": "7_math_2.2.2",
+      "title": "",
+      "objectives": [
+        "Determine slope from graphs by counting rise and run",
+        "Interpret slope from verbal descriptions",
+        "Identify positive, negative, zero, and undefined slopes",
+        "Connect slope to real-world rates of change"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.2"
+    },
+    "27.B": {
+      "code": "7_math_2.3.1",
+      "title": "",
+      "objectives": [
+        "Understand the slope-intercept form y = mx + b",
+        "Identify slope (m) and y-intercept (b) from equations",
+        "Write equations given slope and y-intercept",
+        "Convert between different forms of linear equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.3"
+    },
+    "28.B": {
+      "code": "7_math_2.3.2",
+      "title": "",
+      "objectives": [
+        "Write equations from graphs",
+        "Write equations from tables",
+        "Write equations from verbal descriptions",
+        "Apply slope-intercept form to real-world problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.3"
+    },
+    "29.B": {
+      "code": "7_math_2.4.1",
+      "title": "",
+      "objectives": [
+        "Graph two-variable linear equations using slope-intercept form",
+        "Plot y-intercept and use slope to find additional points",
+        "Create accurate graphs on coordinate planes",
+        "Label graphs appropriately with equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.4"
+    },
+    "30.B": {
+      "code": "7_math_2.4.2",
+      "title": "",
+      "objectives": [
+        "Graph linear equations by creating tables of values",
+        "Use graphing calculators or software to graph equations",
+        "Compare manual and technology-based graphing methods",
+        "Verify solutions using graphs"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.4"
+    },
+    "31.B": {
+      "code": "7_math_2.5.1",
+      "title": "",
+      "objectives": [
+        "Interpret slope as rate of change in real-world contexts",
+        "Understand slope units based on context",
+        "Explain what positive and negative slopes mean in situations",
+        "Connect slope to concepts like speed, cost per item, etc."
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.5"
+    },
+    "32.B": {
+      "code": "7_math_2.5.2",
+      "title": "",
+      "objectives": [
+        "Interpret y-intercept as initial value or starting point",
+        "Understand y-intercept meaning in real-world problems",
+        "Connect y-intercept to concepts like initial fee, starting amount",
+        "Analyze complete linear models using slope and y-intercept"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.5"
+    },
+    "33.B": {
+      "code": "7_math_2.6.1",
+      "title": "",
+      "objectives": [
+        "Solve two-step linear inequalities",
+        "Understand inequality symbols (<, >, ≤, ≥)",
+        "Apply inverse operations to solve inequalities",
+        "Recognize the special rule for multiplying/dividing by negatives"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.2.2"
+    },
+    "34.B": {
+      "code": "7_math_2.6.2",
+      "title": "",
+      "objectives": [
+        "Represent inequality solutions on number lines",
+        "Use interval notation to express solutions",
+        "Graph inequality solutions accurately",
+        "Apply inequalities to real-world constraints"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.2.2"
+    },
+    "35.B": {
+      "code": "7_math_2.7.1",
+      "title": "",
+      "objectives": [
+        "Solve equations of the form x² = p",
+        "Understand that square root equations have two solutions",
+        "Apply square roots to solve geometric problems",
+        "Recognize perfect squares and their roots"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.2.3"
+    },
+    "36.B": {
+      "code": "7_math_2.7.2",
+      "title": "",
+      "objectives": [
+        "Solve equations of the form x³ = q",
+        "Understand that cube root equations have one solution",
+        "Apply cube roots to solve volume problems",
+        "Compare and contrast square and cube root equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.2.3"
+    },
+    "37.B": {
+      "code": "7_math_2.8.1",
+      "title": "",
+      "objectives": [
+        "Determine if a relation is a function",
+        "Apply the vertical line test to graphs",
+        "Understand that functions have exactly one output for each input",
+        "Identify domain and range of relations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.F.1.1"
+    },
+    "38.B": {
+      "code": "7_math_2.8.2",
+      "title": "",
+      "objectives": [
+        "Identify domain from tables, graphs, and equations",
+        "Identify range from tables, graphs, and equations",
+        "Express domain and range using set notation",
+        "Apply domain and range to real-world function contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.F.1.1"
+    },
+    "39.B": {
+      "code": "7_math_2.9.1",
+      "title": "",
+      "objectives": [
+        "Identify linear functions from graphs",
+        "Identify linear functions from equations",
+        "Identify linear functions from tables",
+        "Understand characteristics of linear functions (constant rate of change)"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.F.1.2"
+    },
+    "40.B": {
+      "code": "7_math_2.9.2",
+      "title": "",
+      "objectives": [
+        "Compare linear and non-linear functions",
+        "Recognize non-linear patterns in tables",
+        "Identify non-linear graphs (curves)",
+        "Understand that non-linear functions have changing rates"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.F.1.2"
+    },
+    "41.B": {
+      "code": "7_math_2.10.1",
+      "title": "",
+      "objectives": [
+        "Analyze where functions are increasing",
+        "Analyze where functions are decreasing",
+        "Read function behavior from graphs",
+        "Describe intervals using proper notation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.F.1.3"
+    },
+    "42.B": {
+      "code": "7_math_2.10.2",
+      "title": "",
+      "objectives": [
+        "Identify where functions are constant",
+        "Analyze complete function behavior (increasing, decreasing, constant)",
+        "Apply function analysis to real-world graphs",
+        "Interpret function behavior in context"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.F.1.3"
+    },
+    "43.B": {
+      "code": "7_math_2.review",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 2 standards and concepts",
+        "Demonstrate mastery of linear relationships and slope",
+        "Apply function concepts and analysis",
+        "Solve inequalities and radical equations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.3.1, MA.8.AR.3.2, MA.8.AR.3.3, MA.8.AR.3.4, MA.8.AR.3.5, MA.8.AR.2.2, MA.8.AR.2.3, MA.8.F.1.1, MA.8.F.1.2, MA.8.F.1.3"
+    },
+    "44.B": {
+      "code": "7_math_3.1.1",
+      "title": "",
+      "objectives": [
+        "Determine which ordered pairs satisfy a system of equations",
+        "Substitute ordered pairs into both equations",
+        "Understand that solutions must work for all equations in the system",
+        "Identify solutions versus non-solutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.1"
+    },
+    "45.B": {
+      "code": "7_math_3.1.2",
+      "title": "",
+      "objectives": [
+        "Generate ordered pairs to test in systems",
+        "Verify solutions algebraically",
+        "Understand the meaning of system solutions",
+        "Apply solution concepts to real-world scenarios"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.1"
+    },
+    "46.B": {
+      "code": "7_math_3.2.1",
+      "title": "",
+      "objectives": [
+        "Identify number of solutions from graphs of systems",
+        "Recognize one solution (intersecting lines)",
+        "Recognize no solution (parallel lines)",
+        "Recognize infinite solutions (same line)"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.2"
+    },
+    "47.B": {
+      "code": "7_math_3.2.2",
+      "title": "",
+      "objectives": [
+        "Determine number of solutions from equations without graphing",
+        "Compare slopes and y-intercepts to predict solutions",
+        "Understand conditions for each solution type",
+        "Apply analysis to real-world system scenarios"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.2"
+    },
+    "48.B": {
+      "code": "7_math_3.3.1",
+      "title": "",
+      "objectives": [
+        "Graph both equations in a system on the same coordinate plane",
+        "Identify the point of intersection as the solution",
+        "Check solutions by substituting into original equations",
+        "Understand graphical method limitations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.3"
+    },
+    "49.B": {
+      "code": "7_math_3.3.2",
+      "title": "",
+      "objectives": [
+        "Solve various systems by graphing",
+        "Graph systems with different types of solutions",
+        "Use technology to verify graphical solutions",
+        "Estimate solutions when intersection is not at lattice points"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.3"
+    },
+    "50.B": {
+      "code": "7_math_3.3.3",
+      "title": "",
+      "objectives": [
+        "Model real-world situations with systems of equations",
+        "Solve application problems using graphing",
+        "Interpret system solutions in context",
+        "Determine when graphing is an appropriate solution method"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.3"
+    },
+    "51.B": {
+      "code": "7_math_3.4.1",
+      "title": "",
+      "objectives": [
+        "Construct scatter plots from bivariate data",
+        "Plot ordered pairs accurately on coordinate planes",
+        "Label axes appropriately for context",
+        "Understand scatter plots display relationships between two variables"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.1.1"
+    },
+    "52.B": {
+      "code": "7_math_3.4.2",
+      "title": "",
+      "objectives": [
+        "Construct line graphs to show change over time",
+        "Distinguish between scatter plots and line graphs",
+        "Choose appropriate graph type for data",
+        "Analyze data displays for patterns"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.1.1"
+    },
+    "53.B": {
+      "code": "7_math_3.5.1",
+      "title": "",
+      "objectives": [
+        "Describe positive associations in scatter plots",
+        "Describe negative associations in scatter plots",
+        "Identify strength of associations (strong, weak)",
+        "Understand correlation does not imply causation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.1.2"
+    },
+    "54.B": {
+      "code": "7_math_3.5.2",
+      "title": "",
+      "objectives": [
+        "Identify outliers in scatter plots",
+        "Identify clusters of data points",
+        "Describe scatter plots with no association",
+        "Analyze complete scatter plot patterns"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.1.2"
+    },
+    "55.B": {
+      "code": "7_math_3.6.1",
+      "title": "",
+      "objectives": [
+        "Informally fit straight lines to scatter plots",
+        "Understand the concept of a trend line",
+        "Draw lines that approximate data patterns",
+        "Recognize that trend lines help make predictions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.1.3"
+    },
+    "56.B": {
+      "code": "7_math_3.6.2",
+      "title": "",
+      "objectives": [
+        "Use trend lines to make predictions",
+        "Interpolate values within data range",
+        "Extrapolate values outside data range",
+        "Assess reasonableness of predictions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.1.3"
+    },
+    "57.B": {
+      "code": "7_math_3.7.1",
+      "title": "",
+      "objectives": [
+        "Determine sample space for repeated experiments",
+        "List all possible outcomes systematically",
+        "Use tree diagrams to organize outcomes",
+        "Understand sample space as set of all possible outcomes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.2.1"
+    },
+    "58.B": {
+      "code": "7_math_3.7.2",
+      "title": "",
+      "objectives": [
+        "Create organized lists for sample spaces",
+        "Use tables to display sample spaces",
+        "Count outcomes efficiently",
+        "Apply counting principles to repeated experiments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.2.1"
+    },
+    "59.B": {
+      "code": "7_math_3.8.1",
+      "title": "",
+      "objectives": [
+        "Find theoretical probability of events",
+        "Calculate probability as favorable outcomes / total outcomes",
+        "Express probability as fractions, decimals, and percentages",
+        "Understand probability ranges from 0 to 1"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.2.2"
+    },
+    "60.B": {
+      "code": "7_math_3.8.2",
+      "title": "",
+      "objectives": [
+        "Find probability of compound events",
+        "Use sample spaces to calculate compound probabilities",
+        "Apply probability to independent events",
+        "Solve multi-step probability problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.2.2"
+    },
+    "61.B": {
+      "code": "7_math_3.9.1",
+      "title": "",
+      "objectives": [
+        "Solve real-world probability problems involving games",
+        "Apply probability to contest and lottery scenarios",
+        "Determine fairness of games using probability",
+        "Make decisions based on probability calculations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.2.3"
+    },
+    "62.B": {
+      "code": "7_math_3.9.2",
+      "title": "",
+      "objectives": [
+        "Apply probability to weather predictions",
+        "Understand probability in medical testing and research",
+        "Analyze probability in sports and competitions",
+        "Evaluate probability claims critically"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.2.3"
+    },
+    "63.B": {
+      "code": "7_math_3.9.3",
+      "title": "",
+      "objectives": [
+        "Design probability experiments and simulations",
+        "Compare theoretical and experimental probability",
+        "Conduct probability investigations",
+        "Present probability findings"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.DP.2.3"
+    },
+    "64.B": {
+      "code": "7_math_3.review",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 3 standards and concepts",
+        "Demonstrate mastery of systems of equations",
+        "Apply data analysis and scatter plot skills",
+        "Solve probability problems in various contexts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.AR.4.1, MA.8.AR.4.2, MA.8.AR.4.3, MA.8.DP.1.1, MA.8.DP.1.2, MA.8.DP.1.3, MA.8.DP.2.1, MA.8.DP.2.2, MA.8.DP.2.3"
+    },
+    "65.B": {
+      "code": "7_math_4.1.1",
+      "title": "",
+      "objectives": [
+        "Understand the Pythagorean Theorem (a² + b² = c²)",
+        "Identify legs and hypotenuse in right triangles",
+        "Apply the theorem to find missing side lengths",
+        "Verify the theorem using square models"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.1"
+    },
+    "66.B": {
+      "code": "7_math_4.1.2",
+      "title": "",
+      "objectives": [
+        "Solve real-world problems using Pythagorean Theorem",
+        "Apply theorem to find heights, distances, and lengths",
+        "Determine if a triangle is a right triangle",
+        "Use calculators to work with non-perfect squares"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.1"
+    },
+    "67.B": {
+      "code": "7_math_4.2.1",
+      "title": "",
+      "objectives": [
+        "Use Pythagorean Theorem to find distance between two points",
+        "Apply the distance formula",
+        "Calculate horizontal and vertical distances as legs",
+        "Understand distance formula derives from Pythagorean Theorem"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.2"
+    },
+    "68.B": {
+      "code": "7_math_4.2.2",
+      "title": "",
+      "objectives": [
+        "Solve real-world problems involving coordinate distances",
+        "Apply distance formula to maps and diagrams",
+        "Find perimeters of shapes on coordinate plane",
+        "Determine if points form specific triangle types"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.2"
+    },
+    "69.B": {
+      "code": "7_math_4.3.1",
+      "title": "",
+      "objectives": [
+        "Understand the Triangle Inequality Theorem",
+        "Apply theorem: sum of two sides must be greater than third side",
+        "Determine if three lengths can form a triangle",
+        "Understand why the theorem ensures triangle formation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.3"
+    },
+    "70.B": {
+      "code": "7_math_4.3.2",
+      "title": "",
+      "objectives": [
+        "Find possible ranges for third side of triangle",
+        "Apply Triangle Inequality to real-world contexts",
+        "Solve problems involving triangle side constraints",
+        "Combine Triangle Inequality with other geometric concepts"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.3"
+    },
+    "71.B": {
+      "code": "7_math_4.4.1",
+      "title": "",
+      "objectives": [
+        "Solve problems with complementary angles (sum to 90°)",
+        "Solve problems with supplementary angles (sum to 180°)",
+        "Write and solve equations for unknown angle measures",
+        "Apply angle relationships to diagrams"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.4"
+    },
+    "72.B": {
+      "code": "7_math_4.4.2",
+      "title": "",
+      "objectives": [
+        "Identify and use vertical angle relationships",
+        "Work with adjacent angles and linear pairs",
+        "Solve for multiple unknown angles in diagrams",
+        "Apply angle relationships to intersecting lines"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.4"
+    },
+    "73.B": {
+      "code": "7_math_4.5.1",
+      "title": "",
+      "objectives": [
+        "Apply theorem that triangle angles sum to 180°",
+        "Find missing interior angles of triangles",
+        "Work with exterior angles of triangles",
+        "Understand relationship between interior and exterior angles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.5"
+    },
+    "74.B": {
+      "code": "7_math_4.5.2",
+      "title": "",
+      "objectives": [
+        "Solve multi-step problems with triangle angles",
+        "Apply angle theorems to isosceles and equilateral triangles",
+        "Find angles in triangles with algebraic expressions",
+        "Connect triangle angles to real-world situations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.5"
+    },
+    "75.B": {
+      "code": "7_math_4.6.1",
+      "title": "",
+      "objectives": [
+        "Develop formula for sum of interior angles: (n-2)×180°",
+        "Understand why formula works by dividing into triangles",
+        "Calculate sum of interior angles for various polygons",
+        "Find individual interior angles of regular polygons"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.6"
+    },
+    "76.B": {
+      "code": "7_math_4.6.2",
+      "title": "",
+      "objectives": [
+        "Find unknown angles in irregular polygons",
+        "Determine number of sides from interior angle sum",
+        "Apply polygon formulas to real-world shapes",
+        "Solve problems involving exterior angles of polygons"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.6"
+    },
+    "77.B": {
+      "code": "7_math_4.7.1",
+      "title": "",
+      "objectives": [
+        "Identify reflections across lines",
+        "Reflect figures across x-axis and y-axis",
+        "Understand properties preserved by reflections",
+        "Describe reflections using coordinate notation"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.1"
+    },
+    "78.B": {
+      "code": "7_math_4.7.2",
+      "title": "",
+      "objectives": [
+        "Identify translations (slides) of figures",
+        "Identify rotations (turns) of figures",
+        "Perform transformations on coordinate plane",
+        "Compare properties of different transformations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.1"
+    },
+    "79.B": {
+      "code": "7_math_4.8.1",
+      "title": "",
+      "objectives": [
+        "Understand dilations as enlargements or reductions",
+        "Identify scale factors in dilations",
+        "Recognize that scale factor > 1 enlarges, < 1 reduces",
+        "Understand that dilations preserve shape but not size"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.2"
+    },
+    "80.B": {
+      "code": "7_math_4.8.2",
+      "title": "",
+      "objectives": [
+        "Calculate scale factors from pre-image and image",
+        "Apply scale factors to perform dilations",
+        "Find image dimensions given scale factor",
+        "Solve real-world dilation problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.2"
+    },
+    "81.B": {
+      "code": "7_math_4.9.1",
+      "title": "",
+      "objectives": [
+        "Apply transformation rules to coordinates",
+        "Perform reflections using coordinate rules",
+        "Perform translations using coordinate rules",
+        "Perform rotations using coordinate rules"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.3"
+    },
+    "82.B": {
+      "code": "7_math_4.9.2",
+      "title": "",
+      "objectives": [
+        "Apply sequences of transformations",
+        "Perform dilations using coordinates",
+        "Understand composition of transformations",
+        "Solve complex transformation problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.3"
+    },
+    "83.B": {
+      "code": "7_math_4.10.1",
+      "title": "",
+      "objectives": [
+        "Understand concept of similar triangles",
+        "Identify corresponding sides and angles in similar triangles",
+        "Recognize that similar triangles have equal angles and proportional sides",
+        "Use similarity symbol (∼) correctly"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.4"
+    },
+    "84.B": {
+      "code": "7_math_4.10.2",
+      "title": "",
+      "objectives": [
+        "Solve for unknown sides using proportions",
+        "Apply similar triangles to indirect measurement",
+        "Use similar triangles to find heights and distances",
+        "Solve real-world problems using similarity"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.2.4"
+    },
+    "85.B": {
+      "code": "7_math_4.review",
+      "title": "",
+      "objectives": [
+        "Review all Quarter 4 standards and concepts",
+        "Demonstrate mastery of Pythagorean Theorem",
+        "Apply angle relationships and polygon formulas",
+        "Perform and analyze geometric transformations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.GR.1.1, MA.8.GR.1.2, MA.8.GR.1.3, MA.8.GR.1.4, MA.8.GR.1.5, MA.8.GR.1.6, MA.8.GR.2.1, MA.8.GR.2.2, MA.8.GR.2.3, MA.8.GR.2.4"
+    },
+    "86.B": {
+      "code": "7_math_4.final",
+      "title": "",
+      "objectives": [
+        "Review all standards from Quarters 1-4",
+        "Demonstrate cumulative mastery of Grade 8 Pre-Algebra",
+        "Apply concepts across multiple domains",
+        "Prepare for high school mathematics"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "MA.8.NSO.1.1, MA.8.NSO.1.2, MA.8.NSO.1.3, MA.8.NSO.1.4, MA.8.NSO.1.5, MA.8.NSO.1.6, MA.8.NSO.1.7, MA.8.AR.1.1, MA.8.AR.1.2, MA.8.AR.1.3, MA.8.AR.2.1, MA.8.AR.2.2, MA.8.AR.2.3, MA.8.AR.3.1, MA.8.AR.3.2, MA.8.AR.3.3, MA.8.AR.3.4, MA.8.AR.3.5, MA.8.AR.4.1, MA.8.AR.4.2, MA.8.AR.4.3, MA.8.F.1.1, MA.8.F.1.2, MA.8.F.1.3, MA.8.DP.1.1, MA.8.DP.1.2, MA.8.DP.1.3, MA.8.DP.2.1, MA.8.DP.2.2, MA.8.DP.2.3, MA.8.GR.1.1, MA.8.GR.1.2, MA.8.GR.1.3, MA.8.GR.1.4, MA.8.GR.1.5, MA.8.GR.1.6, MA.8.GR.2.1, MA.8.GR.2.2, MA.8.GR.2.3, MA.8.GR.2.4"
+    }
+  }
+}

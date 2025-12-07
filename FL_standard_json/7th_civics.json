@@ -1,0 +1,1163 @@
+{
+  "7th_civics": {
+    "1.B": {
+      "code": "7_civ_1.1.1",
+      "title": "",
+      "objectives": [
+        "Explain the influence of ancient Greece on America\"s constitutional republic",
+        "Explain the influence of ancient Rome on America\"s constitutional republic",
+        "Compare democratic principles of ancient Greece and Rome with the United States",
+        "Explain how Judeo-Christian ethical ideas influenced America\"s constitutional republic"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.1"
+    },
+    "2.B": {
+      "code": "7_civ_1.1.2",
+      "title": "",
+      "objectives": [
+        "Explain the influence of ancient Greece on America\"s constitutional republic",
+        "Explain the influence of ancient Rome on America\"s constitutional republic",
+        "Compare democratic principles of ancient Greece and Rome with the United States",
+        "Explain how Judeo-Christian ethical ideas influenced America\"s constitutional republic"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.1"
+    },
+    "3.B": {
+      "code": "7_civ_1.2.1",
+      "title": "",
+      "objectives": [
+        "Identify important ideas in the Magna Carta",
+        "Identify important ideas in the Mayflower Compact",
+        "Identify important ideas in the English Bill of Rights",
+        "Identify important ideas in Thomas Paine\"s Common Sense"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.3"
+    },
+    "4.B": {
+      "code": "7_civ_1.2.2",
+      "title": "",
+      "objectives": [
+        "Identify important ideas in the Magna Carta",
+        "Identify important ideas in the Mayflower Compact",
+        "Identify important ideas in the English Bill of Rights",
+        "Identify important ideas in Thomas Paine\"s Common Sense"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.3"
+    },
+    "5.B": {
+      "code": "7_civ_1.3.1",
+      "title": "",
+      "objectives": [
+        "Apply understanding of various forms of government",
+        "Identify different forms of government based on political philosophy",
+        "Analyze scenarios describing various forms of government",
+        "Explain how principles distinguish U.S. constitutional republic from authoritarian nations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.1"
+    },
+    "6.B": {
+      "code": "7_civ_1.3.2",
+      "title": "",
+      "objectives": [
+        "Apply understanding of various forms of government",
+        "Identify different forms of government based on political philosophy",
+        "Analyze scenarios describing various forms of government",
+        "Explain how principles distinguish U.S. constitutional republic from authoritarian nations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.1"
+    },
+    "7.B": {
+      "code": "7_civ_1.4.1",
+      "title": "",
+      "objectives": [
+        "Recognize the structure of the legislative, executive, and judicial branches",
+        "Compare the roles and responsibilities of the three branches",
+        "Identify general powers in Articles I, II, and III of the U.S. Constitution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.3"
+    },
+    "8.B": {
+      "code": "7_civ_1.4.2",
+      "title": "",
+      "objectives": [
+        "Recognize the structure of the legislative, executive, and judicial branches",
+        "Compare the roles and responsibilities of the three branches",
+        "Identify general powers in Articles I, II, and III of the U.S. Constitution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.3"
+    },
+    "9.B": {
+      "code": "7_civ_1.4.3",
+      "title": "",
+      "objectives": [
+        "Recognize the structure of the legislative, executive, and judicial branches",
+        "Compare the roles and responsibilities of the three branches",
+        "Identify general powers in Articles I, II, and III of the U.S. Constitution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.3"
+    },
+    "10.B": {
+      "code": "7_civ_1.5.1",
+      "title": "",
+      "objectives": [
+        "Recognize principles in founding documents",
+        "Explain why religious liberty is a protected right"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.2"
+    },
+    "11.B": {
+      "code": "7_civ_1.5.2",
+      "title": "",
+      "objectives": [
+        "Recognize principles in founding documents",
+        "Explain why religious liberty is a protected right"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.2"
+    },
+    "12.B": {
+      "code": "7_civ_1.6.1",
+      "title": "",
+      "objectives": [
+        "Identify and describe Enlightenment ideas of separation of powers, natural law, and social contract",
+        "Examine how Enlightenment ideas influenced Founders\" beliefs about individual liberties",
+        "Evaluate the influence of Montesquieu\"s and Locke\"s ideas on the Founding Fathers"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.4"
+    },
+    "13.B": {
+      "code": "7_civ_1.6.2",
+      "title": "",
+      "objectives": [
+        "Identify and describe Enlightenment ideas of separation of powers, natural law, and social contract",
+        "Examine how Enlightenment ideas influenced Founders\" beliefs about individual liberties",
+        "Evaluate the influence of Montesquieu\"s and Locke\"s ideas on the Founding Fathers"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.4"
+    },
+    "14.B": {
+      "code": "7_civ_1.7.1",
+      "title": "",
+      "objectives": [
+        "Trace causal relationships between British policies and writing of Declaration of Independence",
+        "Recognize underlying themes of British colonial policies",
+        "Identify colonists\" grievances about taxation, representation, and individual rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.5"
+    },
+    "15.B": {
+      "code": "7_civ_1.7.2",
+      "title": "",
+      "objectives": [
+        "Trace causal relationships between British policies and writing of Declaration of Independence",
+        "Recognize underlying themes of British colonial policies",
+        "Identify colonists\" grievances about taxation, representation, and individual rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.5"
+    },
+    "16.B": {
+      "code": "7_civ_1.8.1",
+      "title": "",
+      "objectives": [
+        "Identify unalienable rights in the Declaration of Independence",
+        "Explain the concept of natural rights",
+        "Analyze the relationship between natural rights and the role of government",
+        "Recognize colonial grievances and their connection to natural rights violations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.6"
+    },
+    "17.B": {
+      "code": "7_civ_1.8.2",
+      "title": "",
+      "objectives": [
+        "Identify unalienable rights in the Declaration of Independence",
+        "Explain the concept of natural rights",
+        "Analyze the relationship between natural rights and the role of government",
+        "Recognize colonial grievances and their connection to natural rights violations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.6"
+    },
+    "18.B": {
+      "code": "7_civ_1.8.3",
+      "title": "",
+      "objectives": [
+        "Identify unalienable rights in the Declaration of Independence",
+        "Explain the concept of natural rights",
+        "Analyze the relationship between natural rights and the role of government",
+        "Recognize colonial grievances and their connection to natural rights violations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.6"
+    },
+    "19.B": {
+      "code": "7_civ_1.9.1",
+      "title": "",
+      "objectives": [
+        "Identify weaknesses of government under Articles of Confederation",
+        "Explain why Congress had no power to tax, regulate trade, or enforce laws",
+        "Recognize the lack of national court system and executive branch",
+        "Understand why changes required unanimous consent of 13 states"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.7"
+    },
+    "20.B": {
+      "code": "7_civ_1.9.2",
+      "title": "",
+      "objectives": [
+        "Identify weaknesses of government under Articles of Confederation",
+        "Explain why Congress had no power to tax, regulate trade, or enforce laws",
+        "Recognize the lack of national court system and executive branch",
+        "Understand why changes required unanimous consent of 13 states"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.7"
+    },
+    "21.B": {
+      "code": "7_civ_1.10.1",
+      "title": "",
+      "objectives": [
+        "Explain how Preamble serves as introduction to U.S. Constitution",
+        "Identify goals and purposes of national government in the Preamble",
+        "Recognize that \"We the People\" means government depends on the people for power"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.8"
+    },
+    "22.B": {
+      "code": "7_civ_1.10.2",
+      "title": "",
+      "objectives": [
+        "Explain how Preamble serves as introduction to U.S. Constitution",
+        "Identify goals and purposes of national government in the Preamble",
+        "Recognize that \"We the People\" means government depends on the people for power"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.8"
+    },
+    "23.B": {
+      "code": "7_civ_2.11.1",
+      "title": "",
+      "objectives": [
+        "Explain the concept of limited government in the U.S. Constitution",
+        "Describe and distinguish between separation of powers and checks and balances",
+        "Analyze how government power is limited",
+        "Recognize examples of separation of powers and checks and balances"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.9"
+    },
+    "24.B": {
+      "code": "7_civ_2.11.2",
+      "title": "",
+      "objectives": [
+        "Explain the concept of limited government in the U.S. Constitution",
+        "Describe and distinguish between separation of powers and checks and balances",
+        "Analyze how government power is limited",
+        "Recognize examples of separation of powers and checks and balances"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.9"
+    },
+    "25.B": {
+      "code": "7_civ_2.12.1",
+      "title": "",
+      "objectives": [
+        "Identify viewpoints of Federalists about ratification of U.S. Constitution",
+        "Identify viewpoints of Anti-Federalists about ratification of U.S. Constitution",
+        "Recognize Anti-Federalists\" reasons for inclusion of a bill of rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.10"
+    },
+    "26.B": {
+      "code": "7_civ_2.12.2",
+      "title": "",
+      "objectives": [
+        "Identify viewpoints of Federalists about ratification of U.S. Constitution",
+        "Identify viewpoints of Anti-Federalists about ratification of U.S. Constitution",
+        "Recognize Anti-Federalists\" reasons for inclusion of a bill of rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.10"
+    },
+    "27.B": {
+      "code": "7_civ_2.13.1",
+      "title": "",
+      "objectives": [
+        "Compare characteristics of societies that operate under rule of law versus those that do not",
+        "Assess importance of rule of law in protecting citizens from arbitrary government power",
+        "Analyze meaning and importance of due process in U.S. legal system",
+        "Evaluate impact of rule of law on governmental officials and institutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.11"
+    },
+    "28.B": {
+      "code": "7_civ_2.13.2",
+      "title": "",
+      "objectives": [
+        "Compare characteristics of societies that operate under rule of law versus those that do not",
+        "Assess importance of rule of law in protecting citizens from arbitrary government power",
+        "Analyze meaning and importance of due process in U.S. legal system",
+        "Evaluate impact of rule of law on governmental officials and institutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.1.11"
+    },
+    "29.B": {
+      "code": "7_civ_2.14.1",
+      "title": "",
+      "objectives": [
+        "Define citizenship as stated in the 14th Amendment",
+        "Explain the process of becoming a naturalized citizen",
+        "Define permanent residency and its role in obtaining citizenship",
+        "Examine impact of naturalization process on society and government"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.1"
+    },
+    "30.B": {
+      "code": "7_civ_2.14.2",
+      "title": "",
+      "objectives": [
+        "Define citizenship as stated in the 14th Amendment",
+        "Explain the process of becoming a naturalized citizen",
+        "Define permanent residency and its role in obtaining citizenship",
+        "Examine impact of naturalization process on society and government"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.1"
+    },
+    "31.B": {
+      "code": "7_civ_2.15.1",
+      "title": "",
+      "objectives": [
+        "Distinguish between obligations and responsibilities of citizenship",
+        "Recognize the concept of common good as reason for fulfilling civic duties",
+        "Evaluate obligations and responsibilities as they relate to active participation",
+        "Identify consequences if citizens do not fulfill obligations and responsibilities"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.2"
+    },
+    "32.B": {
+      "code": "7_civ_2.15.2",
+      "title": "",
+      "objectives": [
+        "Distinguish between obligations and responsibilities of citizenship",
+        "Recognize the concept of common good as reason for fulfilling civic duties",
+        "Evaluate obligations and responsibilities as they relate to active participation",
+        "Identify consequences if citizens do not fulfill obligations and responsibilities"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.2"
+    },
+    "33.B": {
+      "code": "7_civ_2.16.1",
+      "title": "",
+      "objectives": [
+        "Recognize that Bill of Rights comprises first ten amendments",
+        "Recognize five freedoms protected by the First Amendment",
+        "Evaluate how Bill of Rights and other amendments influence individual actions",
+        "Use scenarios to identify rights protected by Bill of Rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.3"
+    },
+    "34.B": {
+      "code": "7_civ_2.16.2",
+      "title": "",
+      "objectives": [
+        "Recognize that Bill of Rights comprises first ten amendments",
+        "Recognize five freedoms protected by the First Amendment",
+        "Evaluate how Bill of Rights and other amendments influence individual actions",
+        "Use scenarios to identify rights protected by Bill of Rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.3"
+    },
+    "35.B": {
+      "code": "7_civ_2.16.3",
+      "title": "",
+      "objectives": [
+        "Recognize that Bill of Rights comprises first ten amendments",
+        "Recognize five freedoms protected by the First Amendment",
+        "Evaluate how Bill of Rights and other amendments influence individual actions",
+        "Use scenarios to identify rights protected by Bill of Rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.3"
+    },
+    "36.B": {
+      "code": "7_civ_2.17.1",
+      "title": "",
+      "objectives": [
+        "Recognize that rights are protected but some rights are limited",
+        "Examine rationales for government-imposed limitations on individual rights",
+        "Use scenarios to examine impact of limiting individual rights",
+        "Examine role of judicial branch in protecting individual rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.4"
+    },
+    "37.B": {
+      "code": "7_civ_2.17.2",
+      "title": "",
+      "objectives": [
+        "Recognize that rights are protected but some rights are limited",
+        "Examine rationales for government-imposed limitations on individual rights",
+        "Use scenarios to examine impact of limiting individual rights",
+        "Examine role of judicial branch in protecting individual rights"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.4"
+    },
+    "38.B": {
+      "code": "7_civ_2.18.1",
+      "title": "",
+      "objectives": [
+        "Examine significance of juries in the American legal system",
+        "Explain types of jury trials",
+        "Explain how juries are selected",
+        "Explain why jury trials are important"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.5"
+    },
+    "39.B": {
+      "code": "7_civ_2.18.2",
+      "title": "",
+      "objectives": [
+        "Examine significance of juries in the American legal system",
+        "Explain types of jury trials",
+        "Explain how juries are selected",
+        "Explain why jury trials are important"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.5"
+    },
+    "40.B": {
+      "code": "7_civ_2.19.1",
+      "title": "",
+      "objectives": [
+        "Explain how elections and voting impact citizens at local, state, and national levels",
+        "Explain origins of Republican and Democratic political parties",
+        "Evaluate their roles in shaping public policy",
+        "Explain how free and fair elections promote trust in democratic institutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.6"
+    },
+    "41.B": {
+      "code": "7_civ_2.19.2",
+      "title": "",
+      "objectives": [
+        "Explain how elections and voting impact citizens at local, state, and national levels",
+        "Explain origins of Republican and Democratic political parties",
+        "Evaluate their roles in shaping public policy",
+        "Explain how free and fair elections promote trust in democratic institutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.6"
+    },
+    "42.B": {
+      "code": "7_civ_2.20.1",
+      "title": "",
+      "objectives": [
+        "Recognize qualifications to seek election to local political offices",
+        "Recognize qualifications to seek election to state political offices",
+        "Recognize qualifications to seek election to national political offices"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.7"
+    },
+    "43.B": {
+      "code": "7_civ_2.20.2",
+      "title": "",
+      "objectives": [
+        "Recognize qualifications to seek election to local political offices",
+        "Recognize qualifications to seek election to state political offices",
+        "Recognize qualifications to seek election to national political offices"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.7"
+    },
+    "44.B": {
+      "code": "7_civ_3.21.1",
+      "title": "",
+      "objectives": [
+        "Identify methods used by media to monitor and hold government accountable",
+        "Identify methods used by individuals to monitor and influence government",
+        "Identify methods used by interest groups to monitor and influence government"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.8"
+    },
+    "45.B": {
+      "code": "7_civ_3.21.2",
+      "title": "",
+      "objectives": [
+        "Identify methods used by media to monitor and hold government accountable",
+        "Identify methods used by individuals to monitor and influence government",
+        "Identify methods used by interest groups to monitor and influence government"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.8"
+    },
+    "46.B": {
+      "code": "7_civ_3.22.1",
+      "title": "",
+      "objectives": [
+        "Use scenarios to identify bias, symbolism, and propaganda",
+        "Evaluate how bias can impact public opinion",
+        "Evaluate how symbolism can impact public opinion",
+        "Evaluate how propaganda can impact public opinion"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.9"
+    },
+    "47.B": {
+      "code": "7_civ_3.22.2",
+      "title": "",
+      "objectives": [
+        "Use scenarios to identify bias, symbolism, and propaganda",
+        "Evaluate how bias can impact public opinion",
+        "Evaluate how symbolism can impact public opinion",
+        "Evaluate how propaganda can impact public opinion"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.9"
+    },
+    "48.B": {
+      "code": "7_civ_3.23.1",
+      "title": "",
+      "objectives": [
+        "Identify appropriate level of government to resolve specific problems",
+        "Identify appropriate government agencies to address local or state problems",
+        "Analyze public policy alternatives to resolve local and state problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.10"
+    },
+    "49.B": {
+      "code": "7_civ_3.23.2",
+      "title": "",
+      "objectives": [
+        "Identify appropriate level of government to resolve specific problems",
+        "Identify appropriate government agencies to address local or state problems",
+        "Analyze public policy alternatives to resolve local and state problems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.2.10"
+    },
+    "50.B": {
+      "code": "7_civ_3.24.1",
+      "title": "",
+      "objectives": [
+        "Apply understanding of federal, confederal, and unitary systems of government",
+        "Compare organizational structures of systems of government",
+        "Recognize examples of these systems of government",
+        "Analyze scenarios describing various systems of government"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.2"
+    },
+    "51.B": {
+      "code": "7_civ_3.24.2",
+      "title": "",
+      "objectives": [
+        "Apply understanding of federal, confederal, and unitary systems of government",
+        "Compare organizational structures of systems of government",
+        "Recognize examples of these systems of government",
+        "Analyze scenarios describing various systems of government"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.2"
+    },
+    "52.B": {
+      "code": "7_civ_3.25.1",
+      "title": "",
+      "objectives": [
+        "Describe the system of federalism as established by U.S. Constitution",
+        "Analyze how federalism limits government power",
+        "Compare concurrent, enumerated, reserved, and delegated powers"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.4"
+    },
+    "53.B": {
+      "code": "7_civ_3.25.2",
+      "title": "",
+      "objectives": [
+        "Describe the system of federalism as established by U.S. Constitution",
+        "Analyze how federalism limits government power",
+        "Compare concurrent, enumerated, reserved, and delegated powers"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.4"
+    },
+    "54.B": {
+      "code": "7_civ_3.26.1",
+      "title": "",
+      "objectives": [
+        "Recognize methods used to propose and ratify amendments to U.S. Constitution",
+        "Identify correct sequence of each amendment process",
+        "Identify importance of a formal amendment process",
+        "Recognize significance of difficulty of amending U.S. Constitution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.5"
+    },
+    "55.B": {
+      "code": "7_civ_3.26.2",
+      "title": "",
+      "objectives": [
+        "Recognize methods used to propose and ratify amendments to U.S. Constitution",
+        "Identify correct sequence of each amendment process",
+        "Identify importance of a formal amendment process",
+        "Recognize significance of difficulty of amending U.S. Constitution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.5"
+    },
+    "56.B": {
+      "code": "7_civ_3.27.1",
+      "title": "",
+      "objectives": [
+        "Recognize how 13th, 14th, 15th, 19th, 24th, 26th Amendments expanded civil rights",
+        "Evaluate impact these amendments have had on American society",
+        "Examine how these amendments increased participation in political process"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.6"
+    },
+    "57.B": {
+      "code": "7_civ_3.27.2",
+      "title": "",
+      "objectives": [
+        "Recognize how 13th, 14th, 15th, 19th, 24th, 26th Amendments expanded civil rights",
+        "Evaluate impact these amendments have had on American society",
+        "Examine how these amendments increased participation in political process"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.6"
+    },
+    "58.B": {
+      "code": "7_civ_3.28.1",
+      "title": "",
+      "objectives": [
+        "Examine processes of legislative branch",
+        "Compare local, state, and national lawmakers",
+        "Compare and contrast lawmaking process at local, state, and national levels"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.7"
+    },
+    "59.B": {
+      "code": "7_civ_3.28.2",
+      "title": "",
+      "objectives": [
+        "Examine processes of legislative branch",
+        "Compare local, state, and national lawmakers",
+        "Compare and contrast lawmaking process at local, state, and national levels"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.7"
+    },
+    "60.B": {
+      "code": "7_civ_3.28.3",
+      "title": "",
+      "objectives": [
+        "Examine processes of legislative branch",
+        "Compare local, state, and national lawmakers",
+        "Compare and contrast lawmaking process at local, state, and national levels"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.7"
+    },
+    "61.B": {
+      "code": "7_civ_3.29.1",
+      "title": "",
+      "objectives": [
+        "Examine processes of executive branch",
+        "Compare and contrast executive authority at local, state, and national levels",
+        "Explain function of administrative agencies"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.8"
+    },
+    "62.B": {
+      "code": "7_civ_3.29.2",
+      "title": "",
+      "objectives": [
+        "Examine processes of executive branch",
+        "Compare and contrast executive authority at local, state, and national levels",
+        "Explain function of administrative agencies"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.8"
+    },
+    "63.B": {
+      "code": "7_civ_3.30.1",
+      "title": "",
+      "objectives": [
+        "Examine processes of judicial branch",
+        "Distinguish between structure, functions, and powers of courts at state and federal levels",
+        "Recognize powers and jurisdiction of courts are derived from their constitutions",
+        "Compare trial and appellate processes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.9"
+    },
+    "64.B": {
+      "code": "7_civ_3.30.2",
+      "title": "",
+      "objectives": [
+        "Examine processes of judicial branch",
+        "Distinguish between structure, functions, and powers of courts at state and federal levels",
+        "Recognize powers and jurisdiction of courts are derived from their constitutions",
+        "Compare trial and appellate processes"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.9"
+    },
+    "65.B": {
+      "code": "7_civ_4.31.1",
+      "title": "",
+      "objectives": [
+        "Explain how historical codes of law influenced the United States",
+        "Recognize natural, constitutional, statutory, case, and common law as sources of law",
+        "Compare civil, criminal, constitutional, and military types of law"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.10"
+    },
+    "66.B": {
+      "code": "7_civ_4.31.2",
+      "title": "",
+      "objectives": [
+        "Explain how historical codes of law influenced the United States",
+        "Recognize natural, constitutional, statutory, case, and common law as sources of law",
+        "Compare civil, criminal, constitutional, and military types of law"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.10"
+    },
+    "67.B": {
+      "code": "7_civ_4.32.1",
+      "title": "",
+      "objectives": [
+        "Recognize landmark Supreme Court cases",
+        "Use primary sources to assess significance of each Supreme Court case",
+        "Evaluate impact of each case on society",
+        "Recognize constitutional principles and individual rights in Supreme Court decisions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.11"
+    },
+    "68.B": {
+      "code": "7_civ_4.32.2",
+      "title": "",
+      "objectives": [
+        "Recognize landmark Supreme Court cases",
+        "Use primary sources to assess significance of each Supreme Court case",
+        "Evaluate impact of each case on society",
+        "Recognize constitutional principles and individual rights in Supreme Court decisions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.11"
+    },
+    "69.B": {
+      "code": "7_civ_4.32.3",
+      "title": "",
+      "objectives": [
+        "Recognize landmark Supreme Court cases",
+        "Use primary sources to assess significance of each Supreme Court case",
+        "Evaluate impact of each case on society",
+        "Recognize constitutional principles and individual rights in Supreme Court decisions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.11"
+    },
+    "70.B": {
+      "code": "7_civ_4.33.1",
+      "title": "",
+      "objectives": [
+        "Identify purposes of a constitution",
+        "Recognize basic outline of U.S. and Florida Constitutions",
+        "Compare amendment process of U.S. and Florida Constitutions",
+        "Recognize U.S. Constitution as supreme law of the land"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.12"
+    },
+    "71.B": {
+      "code": "7_civ_4.33.2",
+      "title": "",
+      "objectives": [
+        "Identify purposes of a constitution",
+        "Recognize basic outline of U.S. and Florida Constitutions",
+        "Compare amendment process of U.S. and Florida Constitutions",
+        "Recognize U.S. Constitution as supreme law of the land"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.12"
+    },
+    "72.B": {
+      "code": "7_civ_4.34.1",
+      "title": "",
+      "objectives": [
+        "Describe and classify specific services provided by local, state, and national governments",
+        "Compare powers and obligations of local, state, and national governments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.13"
+    },
+    "73.B": {
+      "code": "7_civ_4.34.2",
+      "title": "",
+      "objectives": [
+        "Describe and classify specific services provided by local, state, and national governments",
+        "Compare powers and obligations of local, state, and national governments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.13"
+    },
+    "74.B": {
+      "code": "7_civ_4.35.1",
+      "title": "",
+      "objectives": [
+        "Explain origin of Electoral College",
+        "Explain changes made to Electoral College by 12th Amendment"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.14"
+    },
+    "75.B": {
+      "code": "7_civ_4.35.2",
+      "title": "",
+      "objectives": [
+        "Explain origin of Electoral College",
+        "Explain changes made to Electoral College by 12th Amendment"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.14"
+    },
+    "76.B": {
+      "code": "7_civ_4.36.1",
+      "title": "",
+      "objectives": [
+        "Evaluate various economic systems",
+        "Compare economic prosperity and opportunity of current nations",
+        "Analyze advantages of capitalism and free market over government-controlled systems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.15"
+    },
+    "77.B": {
+      "code": "7_civ_4.36.2",
+      "title": "",
+      "objectives": [
+        "Evaluate various economic systems",
+        "Compare economic prosperity and opportunity of current nations",
+        "Analyze advantages of capitalism and free market over government-controlled systems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.15"
+    },
+    "78.B": {
+      "code": "7_civ_4.36.3",
+      "title": "",
+      "objectives": [
+        "Evaluate various economic systems",
+        "Compare economic prosperity and opportunity of current nations",
+        "Analyze advantages of capitalism and free market over government-controlled systems"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.3.15"
+    },
+    "79.B": {
+      "code": "7_civ_4.37.1",
+      "title": "",
+      "objectives": [
+        "Recognize difference between domestic and foreign policy",
+        "Identify issues that relate to U.S. domestic and foreign policy",
+        "Define national interest and identify means available to pursue national interest"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.1"
+    },
+    "80.B": {
+      "code": "7_civ_4.37.2",
+      "title": "",
+      "objectives": [
+        "Recognize difference between domestic and foreign policy",
+        "Identify issues that relate to U.S. domestic and foreign policy",
+        "Define national interest and identify means available to pursue national interest"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.1"
+    },
+    "81.B": {
+      "code": "7_civ_4.38.1",
+      "title": "",
+      "objectives": [
+        "Identify major international organizations in which government plays a role",
+        "Discuss advantages of U.S. membership in international organizations",
+        "Discuss disadvantages of U.S. membership in international organizations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.2"
+    },
+    "82.B": {
+      "code": "7_civ_4.38.2",
+      "title": "",
+      "objectives": [
+        "Identify major international organizations in which government plays a role",
+        "Discuss advantages of U.S. membership in international organizations",
+        "Discuss disadvantages of U.S. membership in international organizations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.2"
+    },
+    "83.B": {
+      "code": "7_civ_4.39.1",
+      "title": "",
+      "objectives": [
+        "Identify specific examples of U.S. involvement in international conflicts",
+        "Identify reasons for U.S. involvement in international conflicts",
+        "Analyze primary source documents pertaining to international incidents",
+        "Identify different methods used by U.S. to deal with international conflict"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.3"
+    },
+    "84.B": {
+      "code": "7_civ_4.39.2",
+      "title": "",
+      "objectives": [
+        "Identify specific examples of U.S. involvement in international conflicts",
+        "Identify reasons for U.S. involvement in international conflicts",
+        "Analyze primary source documents pertaining to international incidents",
+        "Identify different methods used by U.S. to deal with international conflict"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.3"
+    },
+    "85.B": {
+      "code": "7_civ_4.40.1",
+      "title": "",
+      "objectives": [
+        "Recognize historical context of global terrorism over time",
+        "Describe global response to terrorism following September 11, 2001",
+        "Recognize importance of respecting civil liberties while ensuring safety",
+        "Recall timeline of events on September 11, 2001",
+        "Explain ways first responders and civilians were involved in rescue and recovery"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.4"
+    },
+    "86.B": {
+      "code": "7_civ_4.40.2",
+      "title": "",
+      "objectives": [
+        "Recognize historical context of global terrorism over time",
+        "Describe global response to terrorism following September 11, 2001",
+        "Recognize importance of respecting civil liberties while ensuring safety",
+        "Recall timeline of events on September 11, 2001",
+        "Explain ways first responders and civilians were involved in rescue and recovery"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.7.CG.4.4"
+    }
+  }
+}

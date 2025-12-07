@@ -1,0 +1,1208 @@
+{
+  "9th_world_history": {
+    "1.B": {
+      "code": "9_history_1.1.1",
+      "title": "",
+      "objectives": [
+        "Interpret primary and secondary sources",
+        "Authenticate historical documents",
+        "Identify bias in historical sources",
+        "Analyze historical context in documents"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.3"
+    },
+    "2.B": {
+      "code": "9_history_1.1.2",
+      "title": "",
+      "objectives": [
+        "Evaluate multiple perspectives in historical sources",
+        "Compare primary and secondary sources",
+        "Apply source analysis techniques to medieval documents",
+        "Construct arguments using historical evidence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.3"
+    },
+    "3.B": {
+      "code": "9_history_1.2.1",
+      "title": "",
+      "objectives": [
+        "Explain the structure of feudalism in Medieval Europe",
+        "Describe the manor system and its economic functions",
+        "Analyze relationships between lords, vassals, and serfs",
+        "Evaluate the impact of feudalism on European society"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "4.B": {
+      "code": "9_history_1.2.2",
+      "title": "",
+      "objectives": [
+        "Analyze the political and spiritual power of the Catholic Church",
+        "Explain the Church\"s influence on medieval life",
+        "Describe the role of monasteries in preserving knowledge",
+        "Evaluate the relationship between Church and state"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "5.B": {
+      "code": "9_history_1.3.1",
+      "title": "",
+      "objectives": [
+        "Identify the causes and major events of the Crusades",
+        "Analyze the impact of the Crusades on Europe and the Middle East",
+        "Explain cultural and economic exchanges during the Crusades",
+        "Evaluate different perspectives on the Crusades"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "6.B": {
+      "code": "9_history_1.3.2",
+      "title": "",
+      "objectives": [
+        "Describe the development of medieval universities",
+        "Explain scholasticism and its key figures",
+        "Analyze the revival of classical learning",
+        "Evaluate the impact of universities on European intellectual life"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "7.B": {
+      "code": "9_history_1.4.1",
+      "title": "",
+      "objectives": [
+        "Explain Constantinople\"s role as center of trade and culture",
+        "Analyze Justinian\"s Code and its legal legacy",
+        "Describe the development of Eastern Orthodox Christianity",
+        "Compare Byzantine and Western European civilizations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "8.B": {
+      "code": "9_history_1.5.1",
+      "title": "",
+      "objectives": [
+        "Identify the foundations of the Renaissance period",
+        "Explain motivations for European exploration",
+        "Describe early voyages of discovery",
+        "Analyze technological advances that enabled exploration"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "9.B": {
+      "code": "9_history_1.5.2",
+      "title": "",
+      "objectives": [
+        "Identify major explorers and their routes",
+        "Explain the impact of exploration on indigenous peoples",
+        "Analyze the beginning of global trade networks",
+        "Evaluate competing claims and colonial ambitions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "10.B": {
+      "code": "9_history_1.6.1",
+      "title": "",
+      "objectives": [
+        "Create timelines to organize historical events",
+        "Establish cause and effect relationships in history",
+        "Analyze short-term and long-term causation",
+        "Apply timeline skills to medieval and early modern periods"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.1"
+    },
+    "11.B": {
+      "code": "9_history_1.6.2",
+      "title": "",
+      "objectives": [
+        "Analyze multiple causation in historical events",
+        "Distinguish between correlation and causation",
+        "Evaluate consequences of major medieval events",
+        "Construct cause-effect arguments using evidence"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.1"
+    },
+    "12.B": {
+      "code": "9_history_1.7.1",
+      "title": "",
+      "objectives": [
+        "Compare Chinese dynasty system with Western calendars",
+        "Explain the Mayan calendar structure",
+        "Describe the Islamic calendar and its significance",
+        "Analyze the adoption and spread of the Gregorian calendar"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.2"
+    },
+    "13.B": {
+      "code": "9_history_1.8.1",
+      "title": "",
+      "objectives": [
+        "Explain how historians use archaeological methods",
+        "Describe carbon dating and its applications",
+        "Analyze linguistic analysis in historical research",
+        "Evaluate the use of DNA evidence in understanding the past"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.4"
+    },
+    "14.B": {
+      "code": "9_history_1.9.1",
+      "title": "",
+      "objectives": [
+        "Analyze the Great Schism between Eastern and Western Christianity",
+        "Explain Byzantine religious practices and traditions",
+        "Describe the fall of Constantinople in 1453",
+        "Evaluate the Byzantine Empire\"s lasting legacy"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "15.B": {
+      "code": "9_history_1.10.1",
+      "title": "",
+      "objectives": [
+        "Explain the emergence of centralized monarchies",
+        "Analyze the decline of feudalism",
+        "Describe the formation of England, France, and Spain as nations",
+        "Evaluate factors contributing to nation-state development"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "16.B": {
+      "code": "9_history_1.11.1",
+      "title": "",
+      "objectives": [
+        "Explain the structure of Japanese feudalism",
+        "Describe the samurai code of bushido",
+        "Compare Japanese and European feudal systems",
+        "Analyze the role of the shogun and daimyo"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "17.B": {
+      "code": "9_history_1.11.2",
+      "title": "",
+      "objectives": [
+        "Explain Shinto and Buddhist influences in Japanese culture",
+        "Describe Japanese isolation policies",
+        "Analyze Japanese cultural achievements in art and literature",
+        "Evaluate the impact of religion on Japanese society"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "18.B": {
+      "code": "9_history_1.12.1",
+      "title": "",
+      "objectives": [
+        "Describe the expansion of Islamic civilizations",
+        "Explain the cultural achievements of the Islamic Golden Age",
+        "Analyze the role of Baghdad and Cordoba as centers of learning",
+        "Evaluate Islamic contributions to world civilization"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "19.B": {
+      "code": "9_history_1.12.2",
+      "title": "",
+      "objectives": [
+        "Identify major Islamic scholars and their contributions",
+        "Explain advances in mathematics, astronomy, and medicine",
+        "Describe the development of algebra and algorithms",
+        "Analyze Islamic influence on European scholarship"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "20.B": {
+      "code": "9_history_1.12.3",
+      "title": "",
+      "objectives": [
+        "Explain Islamic trade networks connecting Europe, Africa, and Asia",
+        "Describe how Islamic scholars preserved classical Greek and Roman texts",
+        "Analyze cultural diffusion along trade routes",
+        "Evaluate the role of Islamic civilization in connecting world cultures"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "21.B": {
+      "code": "9_history_1.13.1",
+      "title": "",
+      "objectives": [
+        "Compare feudal systems in Europe and Japan",
+        "Analyze the role of religion in different medieval civilizations",
+        "Evaluate interactions between medieval civilizations",
+        "Synthesize understanding of the medieval period"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.2"
+    },
+    "22.B": {
+      "code": "9_history_1.14.1",
+      "title": "",
+      "objectives": [
+        "Demonstrate understanding of medieval civilizations",
+        "Apply historical inquiry skills to analyze sources",
+        "Construct arguments using evidence from the medieval period",
+        "Evaluate cause-effect relationships in medieval history"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.1, SS.912.W.1.2, SS.912.W.1.3, SS.912.W.1.4, SS.912.W.2"
+    },
+    "23.B": {
+      "code": "9_history_2.15.1",
+      "title": "",
+      "objectives": [
+        "Compare conflicting interpretations of world events",
+        "Explain different schools of thought in historiography",
+        "Analyze how bias affects historical interpretation",
+        "Evaluate the validity of different historical arguments"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.5"
+    },
+    "24.B": {
+      "code": "9_history_2.16.1",
+      "title": "",
+      "objectives": [
+        "Evaluate how history shapes individual and cultural identity",
+        "Analyze the role of historical narratives in society",
+        "Explain how historical memory influences present actions",
+        "Assess the importance of studying history"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.1.6"
+    },
+    "25.B": {
+      "code": "9_history_2.17.1",
+      "title": "",
+      "objectives": [
+        "Explain the concept of Renaissance humanism",
+        "Describe the revival of classical Greek and Roman learning",
+        "Identify key humanist thinkers and their ideas",
+        "Analyze the shift from medieval to Renaissance worldview"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "26.B": {
+      "code": "9_history_2.18.1",
+      "title": "",
+      "objectives": [
+        "Identify major Renaissance artists and their works",
+        "Explain innovations in perspective, realism, and technique",
+        "Describe architectural achievements of the Renaissance",
+        "Analyze how Renaissance art reflected humanist values"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "27.B": {
+      "code": "9_history_2.19.1",
+      "title": "",
+      "objectives": [
+        "Explain the growth of banking and commerce in Italian city-states",
+        "Describe the role of the Medici family in Florence",
+        "Analyze the development of capitalism and mercantilism",
+        "Evaluate the connection between wealth and cultural patronage"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "28.B": {
+      "code": "9_history_2.20.1",
+      "title": "",
+      "objectives": [
+        "Compare the Northern Renaissance to the Italian Renaissance",
+        "Explain the role of the printing press in spreading ideas",
+        "Identify Northern Renaissance artists and writers",
+        "Analyze how Renaissance ideas spread throughout Europe"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "29.B": {
+      "code": "9_history_2.21.1",
+      "title": "",
+      "objectives": [
+        "Explain the causes of the Protestant Reformation",
+        "Describe Martin Luther\"s criticisms of the Catholic Church",
+        "Analyze the significance of the 95 Theses",
+        "Evaluate the immediate impact of Luther\"s actions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "30.B": {
+      "code": "9_history_2.21.2",
+      "title": "",
+      "objectives": [
+        "Describe the spread of Protestant denominations",
+        "Explain religious wars and conflicts in Europe",
+        "Analyze the political impact of the Reformation",
+        "Evaluate the role of rulers in religious change"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "31.B": {
+      "code": "9_history_2.22.1",
+      "title": "",
+      "objectives": [
+        "Explain the Catholic Church\"s response to the Reformation",
+        "Describe the reforms of the Council of Trent",
+        "Analyze the role of the Jesuits in the Counter-Reformation",
+        "Evaluate the effectiveness of Catholic reforms"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "32.B": {
+      "code": "9_history_2.23.1",
+      "title": "",
+      "objectives": [
+        "Identify major Protestant denominations that emerged",
+        "Explain differences between Lutheran, Calvinism, and Anglican churches",
+        "Analyze the impact of religious diversity on European society",
+        "Evaluate the concept of religious tolerance in early modern Europe"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "33.B": {
+      "code": "9_history_2.24.1",
+      "title": "",
+      "objectives": [
+        "Describe how ideas from Middle Ages led to Scientific Revolution",
+        "Explain the development of the scientific method",
+        "Identify the shift from religious to empirical explanations",
+        "Analyze Renaissance humanism\"s contribution to scientific thinking"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.4.5"
+    },
+    "34.B": {
+      "code": "9_history_2.24.2",
+      "title": "",
+      "objectives": [
+        "Explain Copernicus\"s heliocentric theory",
+        "Describe the challenge to geocentric worldview",
+        "Analyze resistance from religious authorities",
+        "Evaluate the significance of the Copernican Revolution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.4.5"
+    },
+    "35.B": {
+      "code": "9_history_2.24.3",
+      "title": "",
+      "objectives": [
+        "Describe Galileo\"s astronomical observations and experiments",
+        "Explain Galileo\"s support for heliocentrism",
+        "Analyze Galileo\"s conflict with the Catholic Church",
+        "Evaluate the role of technology (telescope) in scientific discovery"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.4.5"
+    },
+    "36.B": {
+      "code": "9_history_2.24.4",
+      "title": "",
+      "objectives": [
+        "Explain Newton\"s laws of motion and universal gravitation",
+        "Describe the establishment of the scientific method",
+        "Analyze the impact of Scientific Revolution on European thought",
+        "Evaluate how science challenged traditional authority"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.4.5"
+    },
+    "37.B": {
+      "code": "9_history_2.25.1",
+      "title": "",
+      "objectives": [
+        "Explain the Columbian Exchange and its global impact",
+        "Describe the exchange of plants, animals, diseases, and ideas",
+        "Analyze the demographic catastrophe in the Americas",
+        "Evaluate the long-term consequences of the Columbian Exchange"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "38.B": {
+      "code": "9_history_2.25.2",
+      "title": "",
+      "objectives": [
+        "Describe the establishment of Spanish, Portuguese, Dutch, and English empires",
+        "Explain the development of global trade networks",
+        "Analyze the economic motivations for colonization",
+        "Evaluate the impact of colonization on indigenous populations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "39.B": {
+      "code": "9_history_2.26.1",
+      "title": "",
+      "objectives": [
+        "Compare and contrast Renaissance and Reformation movements",
+        "Analyze connections between cultural and religious changes",
+        "Synthesize understanding of early modern European transformation",
+        "Evaluate lasting impacts on Western civilization"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3, SS.912.W.4.5"
+    },
+    "40.B": {
+      "code": "9_history_2.26.2",
+      "title": "",
+      "objectives": [
+        "Research cultural exchanges along trade routes",
+        "Model historical trade interactions",
+        "Analyze economic and cultural impacts of global trade",
+        "Create presentations on cultural exchange"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "41.B": {
+      "code": "9_history_2.26.3",
+      "title": "",
+      "objectives": [
+        "Complete cultural exchange simulation activities",
+        "Present findings on trade and cultural diffusion",
+        "Evaluate the role of technology in exploration",
+        "Synthesize learning from Renaissance to Exploration period"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3"
+    },
+    "42.B": {
+      "code": "9_history_2.27.1",
+      "title": "",
+      "objectives": [
+        "Demonstrate understanding of Renaissance cultural achievements",
+        "Analyze causes and effects of the Protestant Reformation",
+        "Evaluate the Scientific Revolution\"s impact",
+        "Assess the global consequences of European exploration"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3, SS.912.W.4.5"
+    },
+    "43.B": {
+      "code": "9_history_2.28.1",
+      "title": "",
+      "objectives": [
+        "Present cultural exchange projects",
+        "Review key concepts from Renaissance to Exploration",
+        "Reflect on connections between cultural and scientific changes",
+        "Prepare for Spring Quarter topics"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.3, SS.912.W.4.5"
+    },
+    "44.B": {
+      "code": "9_history_3.29.1",
+      "title": "",
+      "objectives": [
+        "Explain the concept of natural rights",
+        "Describe social contract theory (Locke, Hobbes, Rousseau)",
+        "Analyze Enlightenment challenges to absolute monarchy",
+        "Evaluate the influence of Enlightenment on modern democracy"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "45.B": {
+      "code": "9_history_3.29.2",
+      "title": "",
+      "objectives": [
+        "Explain Montesquieu\"s separation of powers",
+        "Describe Voltaire\"s advocacy for religious tolerance",
+        "Analyze the role of reason in Enlightenment thought",
+        "Evaluate Enlightenment impact on government structure"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "46.B": {
+      "code": "9_history_3.29.3",
+      "title": "",
+      "objectives": [
+        "Describe the Enlightenment emphasis on reason and science",
+        "Explain the challenge to traditional authority",
+        "Analyze the role of salons and coffeehouses in spreading ideas",
+        "Evaluate the Encyclopedia and spread of knowledge"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "47.B": {
+      "code": "9_history_3.30.1",
+      "title": "",
+      "objectives": [
+        "Explain Enlightenment ideas in the Declaration of Independence",
+        "Analyze the American Revolution as inspiration for other revolutions",
+        "Describe the creation of the U.S. Constitution",
+        "Evaluate how American Revolution applied Enlightenment principles"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "48.B": {
+      "code": "9_history_3.30.2",
+      "title": "",
+      "objectives": [
+        "Identify the causes of the French Revolution",
+        "Describe the Estates-General and Tennis Court Oath",
+        "Explain the fall of the Bastille and Declaration of Rights of Man",
+        "Analyze the radical phase and rise of the Republic"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "49.B": {
+      "code": "9_history_3.30.3",
+      "title": "",
+      "objectives": [
+        "Describe the Reign of Terror and its causes",
+        "Explain the rise of Napoleon Bonaparte",
+        "Analyze Napoleon\"s reforms and military campaigns",
+        "Evaluate the spread of revolutionary ideals through conquest"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "50.B": {
+      "code": "9_history_3.30.4",
+      "title": "",
+      "objectives": [
+        "Analyze the long-term effects of the French Revolution",
+        "Explain the spread of nationalism in Europe",
+        "Describe the Congress of Vienna and conservative reaction",
+        "Evaluate the French Revolution\"s influence on later revolutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "51.B": {
+      "code": "9_history_3.31.1",
+      "title": "",
+      "objectives": [
+        "Identify causes of Latin American independence movements",
+        "Describe the roles of Simón Bolívar and José de San Martín",
+        "Explain the liberation of various Latin American nations",
+        "Analyze challenges faced by new Latin American republics"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "52.B": {
+      "code": "9_history_3.31.2",
+      "title": "",
+      "objectives": [
+        "Explain the causes of the Haitian Revolution",
+        "Describe Toussaint L\"Ouverture\"s leadership",
+        "Analyze the success of the slave revolt",
+        "Evaluate the Haitian Revolution as the first successful slave rebellion"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "53.B": {
+      "code": "9_history_3.31.3",
+      "title": "",
+      "objectives": [
+        "Describe the spread of constitutional government",
+        "Explain the development of rights and liberties concepts",
+        "Analyze the emergence of nationalism",
+        "Evaluate the global impact of democratic revolutions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5"
+    },
+    "54.B": {
+      "code": "9_history_3.32.1",
+      "title": "",
+      "objectives": [
+        "Identify major technological innovations of the Industrial Revolution",
+        "Explain the significance of steam power and mechanization",
+        "Describe innovations in textile, iron, and transportation industries",
+        "Analyze why the Industrial Revolution began in Britain"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6"
+    },
+    "55.B": {
+      "code": "9_history_3.33.1",
+      "title": "",
+      "objectives": [
+        "Explain the development of the factory system",
+        "Describe the growth of cities and urban problems",
+        "Analyze working conditions in factories",
+        "Evaluate the environmental impact of industrialization"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6"
+    },
+    "56.B": {
+      "code": "9_history_3.33.2",
+      "title": "",
+      "objectives": [
+        "Describe the emergence of the middle and working classes",
+        "Explain the rise of labor unions and reform movements",
+        "Analyze changing gender roles during industrialization",
+        "Evaluate attempts to improve working conditions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6"
+    },
+    "57.B": {
+      "code": "9_history_3.34.1",
+      "title": "",
+      "objectives": [
+        "Explain the principles of capitalism and free market economics",
+        "Describe Adam Smith\"s ideas in The Wealth of Nations",
+        "Analyze laissez-faire economics",
+        "Evaluate the benefits and drawbacks of capitalism"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6.3"
+    },
+    "58.B": {
+      "code": "9_history_3.34.2",
+      "title": "",
+      "objectives": [
+        "Explain the principles of socialism and communism",
+        "Describe Karl Marx\"s critique of capitalism",
+        "Analyze the concept of class struggle in Marxist theory",
+        "Compare capitalism, socialism, and communism"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6.3"
+    },
+    "59.B": {
+      "code": "9_history_3.35.1",
+      "title": "",
+      "objectives": [
+        "Identify the causes of New Imperialism",
+        "Explain economic motivations for imperial expansion",
+        "Describe the search for raw materials and markets",
+        "Analyze the role of industrial capitalism in imperialism"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6.6"
+    },
+    "60.B": {
+      "code": "9_history_3.35.2",
+      "title": "",
+      "objectives": [
+        "Explain Social Darwinism and its misapplication to human societies",
+        "Describe the concept of \"White Man's Burden\"",
+        "Analyze racist justifications for imperialism",
+        "Evaluate the cultural impact of imperial ideology"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6.6"
+    },
+    "61.B": {
+      "code": "9_history_3.35.3",
+      "title": "",
+      "objectives": [
+        "Describe resistance movements against imperialism",
+        "Analyze the effects of imperialism on colonized peoples",
+        "Explain economic exploitation and cultural disruption",
+        "Evaluate the lasting legacy of imperialism"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6.6"
+    },
+    "62.B": {
+      "code": "9_history_3.36.1",
+      "title": "",
+      "objectives": [
+        "Explain the causes and consequences of the Opium Wars",
+        "Describe the Treaty of Nanjing and \"unequal treaties\"",
+        "Analyze the Taiping Rebellion",
+        "Evaluate the impact of foreign imperialism on China"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6.7"
+    },
+    "63.B": {
+      "code": "9_history_3.36.2",
+      "title": "",
+      "objectives": [
+        "Describe the Boxer Rebellion and its suppression",
+        "Explain the collapse of the Qing Dynasty",
+        "Analyze the 1911 Revolution and rise of the Republic",
+        "Evaluate China\"s transition from empire to republic"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.6.7"
+    },
+    "64.B": {
+      "code": "9_history_3.37.1",
+      "title": "",
+      "objectives": [
+        "Demonstrate understanding of Enlightenment philosophy",
+        "Analyze causes and effects of democratic revolutions",
+        "Evaluate the impact of the Industrial Revolution",
+        "Assess the causes and consequences of imperialism"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.5, SS.912.W.6, SS.912.W.6.3, SS.912.W.6.6, SS.912.W.6.7"
+    },
+    "65.B": {
+      "code": "9_history_4.38.1",
+      "title": "",
+      "objectives": [
+        "Explain the MAIN causes of World War I",
+        "Describe the alliance system in Europe",
+        "Analyze the arms race and militarism",
+        "Evaluate how nationalism contributed to tensions"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7.1"
+    },
+    "66.B": {
+      "code": "9_history_4.38.2",
+      "title": "",
+      "objectives": [
+        "Describe the assassination of Archduke Franz Ferdinand",
+        "Explain how the alliance system activated",
+        "Analyze the July Crisis and outbreak of war",
+        "Evaluate whether World War I was inevitable"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7.1"
+    },
+    "67.B": {
+      "code": "9_history_4.39.1",
+      "title": "",
+      "objectives": [
+        "Identify new military technologies (machine guns, poison gas, tanks, airplanes)",
+        "Describe the nature of trench warfare",
+        "Analyze the stalemate on the Western Front",
+        "Evaluate the human cost of new warfare technologies"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "68.B": {
+      "code": "9_history_4.39.2",
+      "title": "",
+      "objectives": [
+        "Explain the concept of total war",
+        "Describe the home front and civilian mobilization",
+        "Analyze the global nature of the conflict",
+        "Evaluate the entry of the United States into the war"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "69.B": {
+      "code": "9_history_4.40.1",
+      "title": "",
+      "objectives": [
+        "Explain the causes of the Russian Revolution",
+        "Describe the fall of the Romanov dynasty",
+        "Analyze Lenin and the Bolshevik seizure of power",
+        "Evaluate the impact of World War I on Russia"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "70.B": {
+      "code": "9_history_4.40.2",
+      "title": "",
+      "objectives": [
+        "Describe the Russian Civil War",
+        "Explain the formation of the Soviet Union",
+        "Analyze Communist policies under Lenin",
+        "Evaluate the global impact of the Communist revolution"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "71.B": {
+      "code": "9_history_4.41.1",
+      "title": "",
+      "objectives": [
+        "Describe the Paris Peace Conference",
+        "Explain the major terms of the Treaty of Versailles",
+        "Analyze the war guilt clause and reparations",
+        "Evaluate German reactions to the treaty"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "72.B": {
+      "code": "9_history_4.41.2",
+      "title": "",
+      "objectives": [
+        "Explain the creation and goals of the League of Nations",
+        "Describe the redrawing of European borders",
+        "Analyze weaknesses of the peace settlement",
+        "Evaluate how the treaty contributed to World War II"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "73.B": {
+      "code": "9_history_4.42.1",
+      "title": "",
+      "objectives": [
+        "Describe economic problems in the 1920s",
+        "Explain the causes of the Great Depression",
+        "Analyze the global spread of economic crisis",
+        "Evaluate government responses to the Depression"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "74.B": {
+      "code": "9_history_4.42.2",
+      "title": "",
+      "objectives": [
+        "Explain the rise of fascism in Italy and Germany",
+        "Describe the totalitarian state in the Soviet Union",
+        "Analyze the appeal of totalitarian ideologies",
+        "Evaluate the failure of democratic governments to respond"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.7"
+    },
+    "75.B": {
+      "code": "9_history_4.43.1",
+      "title": "",
+      "objectives": [
+        "Identify the causes of World War II",
+        "Explain Hitler\"s expansionist policies and appeasement",
+        "Describe the outbreak of war in Europe and Asia",
+        "Analyze the failure of the League of Nations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "76.B": {
+      "code": "9_history_4.43.2",
+      "title": "",
+      "objectives": [
+        "Describe major battles and campaigns in Europe",
+        "Explain the war in the Pacific",
+        "Analyze key turning points (Stalingrad, Midway, D-Day)",
+        "Evaluate the role of technology in World War II"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "77.B": {
+      "code": "9_history_4.43.3",
+      "title": "",
+      "objectives": [
+        "Describe the systematic persecution and genocide of Jews",
+        "Explain the Holocaust and concentration camps",
+        "Analyze other victims of Nazi persecution",
+        "Evaluate the global response and lessons learned"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "78.B": {
+      "code": "9_history_4.43.4",
+      "title": "",
+      "objectives": [
+        "Describe the final defeat of Germany and Japan",
+        "Explain the use of atomic weapons",
+        "Analyze the human and material costs of the war",
+        "Evaluate the establishment of the United Nations"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "79.B": {
+      "code": "9_history_4.44.1",
+      "title": "",
+      "objectives": [
+        "Explain the breakdown of the wartime alliance",
+        "Describe the division of Germany and Europe",
+        "Analyze the Iron Curtain and Soviet expansion",
+        "Evaluate the origins of the Cold War conflict"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "80.B": {
+      "code": "9_history_4.44.2",
+      "title": "",
+      "objectives": [
+        "Explain the formation of NATO and Warsaw Pact",
+        "Describe the policy of containment",
+        "Analyze the Marshall Plan and Berlin Airlift",
+        "Evaluate the militarization of the Cold War"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "81.B": {
+      "code": "9_history_4.44.3",
+      "title": "",
+      "objectives": [
+        "Describe the development of nuclear weapons",
+        "Explain the concept of mutually assured destruction (MAD)",
+        "Analyze nuclear crises (Cuban Missile Crisis)",
+        "Evaluate efforts at arms control and détente"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "82.B": {
+      "code": "9_history_4.44.4",
+      "title": "",
+      "objectives": [
+        "Explain the Korean War and its outcome",
+        "Describe the Vietnam War and U.S. involvement",
+        "Analyze other Cold War conflicts (Afghanistan, Central America)",
+        "Evaluate the human cost of proxy wars"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "83.B": {
+      "code": "9_history_4.44.5",
+      "title": "",
+      "objectives": [
+        "Describe the Space Race between superpowers",
+        "Explain major achievements (Sputnik, Moon landing)",
+        "Analyze technological competition during Cold War",
+        "Evaluate the legacy of the Space Race"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "84.B": {
+      "code": "9_history_4.44.6",
+      "title": "",
+      "objectives": [
+        "Explain factors leading to Soviet collapse",
+        "Describe Gorbachev\"s reforms (glasnost and perestroika)",
+        "Analyze the fall of the Berlin Wall and collapse of communist regimes",
+        "Evaluate the end of the Cold War and its consequences"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "85.B": {
+      "code": "9_history_4.45.1",
+      "title": "",
+      "objectives": [
+        "Describe the process of decolonization after World War II",
+        "Explain independence movements in Africa and Asia",
+        "Analyze challenges faced by newly independent nations",
+        "Evaluate the legacy of colonialism in the modern world"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    },
+    "86.B": {
+      "code": "9_history_4.46.1",
+      "title": "",
+      "objectives": [
+        "Explain the process and effects of globalization",
+        "Analyze contemporary global challenges",
+        "Evaluate the role of technology in the modern world",
+        "Synthesize understanding of world history from medieval to modern times"
+      ],
+      "materials": "",
+      "activities": [],
+      "assessment": "",
+      "standards": "SS.912.W.8"
+    }
+  }
+}
